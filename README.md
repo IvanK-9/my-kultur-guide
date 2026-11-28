@@ -34,9 +34,9 @@ $env:PYTHONPATH = "src"
 python -m kultur_bot web --port 8765
 ```
 
-Export static GitHub Pages bundle (`docs/index.html` + `docs/data/events.json`):
+Export static GitHub Pages bundle (`index.html` + `data/events.json`):
 ```powershell
 $env:PYTHONPATH = "src"
-python -m kultur_bot export-static --out docs
+python -m kultur_bot export-static --out .
 ```
-Enable GitHub Pages in repository **Settings → Pages → Deploy from a branch (`main` / `/docs`)**.
+Enable GitHub Pages in repository **Settings → Pages → Deploy from a branch (`main` / `/ (root)`)**.

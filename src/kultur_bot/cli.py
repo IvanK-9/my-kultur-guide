@@ -51,9 +51,9 @@ def build_parser() -> argparse.ArgumentParser:
     web_cmd.add_argument("--host", default="127.0.0.1", help="Bind host.")
     web_cmd.add_argument("--port", type=int, default=8765, help="Bind port.")
 
-    export_cmd = sub.add_parser("export-static", help="Export static GitHub Pages bundle to docs/.")
+    export_cmd = sub.add_parser("export-static", help="Export static GitHub Pages bundle.")
     export_cmd.add_argument("--cal", default=DEFAULT_CALENDAR_ID, help="Target Google Calendar ID.")
-    export_cmd.add_argument("--out", default="docs", help="Output directory (default: docs).")
+    export_cmd.add_argument("--out", default=".", help="Output directory (default: repo root).")
     export_cmd.add_argument("--days", type=int, default=180, help="Lookahead horizon in days.")
     export_cmd.add_argument(
         "--source",
