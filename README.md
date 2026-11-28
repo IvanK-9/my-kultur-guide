@@ -33,3 +33,10 @@ Launch the local web mini-panel (`http://127.0.0.1:8765`) for browsing and marki
 $env:PYTHONPATH = "src"
 python -m kultur_bot web --port 8765
 ```
+
+Export static GitHub Pages bundle (`docs/index.html` + `docs/data/events.json`):
+```powershell
+$env:PYTHONPATH = "src"
+python -m kultur_bot export-static --out docs
+```
+Enable GitHub Pages in repository **Settings → Pages → Deploy from a branch (`main` / `/docs`)**.

@@ -6,11 +6,12 @@ import argparse
 import json
 import sys
 from datetime import datetime
+from pathlib import Path
 
 from .calendar_sync import create_weekly_recurring_event, sync_events
 from .models import DEFAULT_CALENDAR_ID, STOCKHOLM_TZ
 from .scrapers import fetch_all_venues
-from .web_server import serve_web
+from .web_server import export_static_site, serve_web
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -49,6 +50,17 @@ def build_parser() -> argparse.ArgumentParser:
     web_cmd.add_argument("--cal", default=DEFAULT_CALENDAR_ID, help="Target Google Calendar ID.")
     web_cmd.add_argument("--host", default="127.0.0.1", help="Bind host.")
     web_cmd.add_argument("--port", type=int, default=8765, help="Bind port.")
+
+    export_cmd = sub.add_parser("export-static", help="Export static GitHub Pages bundle to docs/.")
+    export_cmd.add_argument("--cal", default=DEFAULT_CALENDAR_ID, help="Target Google Calendar ID.")
+    export_cmd.add_argument("--out", default="docs", help="Output directory (default: docs).")
+    export_cmd.add_argument("--days", type=int, default=180, help="Lookahead horizon in days.")
+    export_cmd.add_argument(
+        "--source",
+        choices=["auto", "calendar", "scrapers"],
+        default="auto",
+        help="Event source: calendar, scrapers, or auto.",
+    )
     return parser
 
 
@@ -127,6 +139,16 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "web":
         serve_web(host=args.host, port=args.port, calendar_id=args.cal)
+        return 0
+
+    if args.command == "export-static":
+        out = export_static_site(
+            out_dir=Path(args.out),
+            days=args.days,
+            calendar_id=args.cal,
+            source=args.source,
+        )
+        print(f"Exported static bundle to {out}")
         return 0
 
     return 2

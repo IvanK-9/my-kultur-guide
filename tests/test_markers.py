@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import json
+import tempfile
 import threading
 import unittest
 import urllib.request
 from http.server import ThreadingHTTPServer
+from pathlib import Path
 
 from kultur_bot.calendar_sync import set_event_mark
 from kultur_bot.markers import (
@@ -18,7 +20,7 @@ from kultur_bot.markers import (
     resolve_color_id,
     strip_markers,
 )
-from kultur_bot.web_server import make_handler
+from kultur_bot.web_server import export_static_site, make_handler, sanitize_public_text
 
 
 class MarkerTests(unittest.TestCase):
@@ -111,6 +113,37 @@ class MarkerTests(unittest.TestCase):
         finally:
             server.shutdown()
             server.server_close()
+
+    def test_sanitize_public_text_and_export_static_site(self) -> None:
+        raw = "Zoom: https://us02web.zoom.us/j/123?pwd=SECRET | Пароль: 075895 | viktoriya.durga@gmail.com | Swish 0702486889"
+        cleaned = sanitize_public_text(raw)
+        self.assertNotIn("SECRET", cleaned)
+        self.assertNotIn("075895", cleaned)
+        self.assertNotIn("viktoriya.durga@gmail.com", cleaned)
+        self.assertNotIn("0702486889", cleaned)
+
+        ev = {
+            "id": "ev3",
+            "summary": "[А👀] Weapon",
+            "description": "Площадка: Encore | Email: test@example.com | Source: https://example.com/w",
+            "location": "Encore, Sundbyberg",
+            "start": {"dateTime": "2027-01-22T19:00:00+01:00"},
+            "end": {"dateTime": "2027-01-22T22:00:00+01:00"},
+        }
+
+        def fake_runner(cmd: list[str]) -> tuple[int, str, str]:
+            if cmd[1:3] == ["readonly", "events"]:
+                return 0, json.dumps([ev]), ""
+            return 1, "", "unexpected"
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out = export_static_site(Path(tmp) / "docs", source="calendar", runner=fake_runner)
+            self.assertTrue((out / ".nojekyll").is_file())
+            self.assertTrue((out / "index.html").is_file())
+            payload = json.loads((out / "data" / "events.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(payload["events"]), 1)
+            self.assertEqual(payload["events"][0]["title"], "Weapon")
+            self.assertNotIn("test@example.com", payload["events"][0]["description"])
 
 
 if __name__ == "__main__":

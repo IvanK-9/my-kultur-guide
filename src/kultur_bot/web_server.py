@@ -1,4 +1,4 @@
-"""Lightweight local web mini-panel for browsing and marking kultur events."""
+"""Lightweight local web mini-panel and static GitHub Pages exporter."""
 
 from __future__ import annotations
 
@@ -7,6 +7,7 @@ import re
 from datetime import datetime, timedelta
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
@@ -18,8 +19,8 @@ from .calendar_sync import (
     set_event_mark,
     sync_events,
 )
-from .markers import MarkStatus, Person, parse_marked_summary
-from .models import DEFAULT_CALENDAR_ID, STOCKHOLM_TZ
+from .markers import parse_marked_summary
+from .models import DEFAULT_CALENDAR_ID, STOCKHOLM_TZ, ConcertEvent
 from .scrapers import fetch_all_venues
 
 HTML_PAGE = """<!DOCTYPE html>
@@ -127,6 +128,18 @@ HTML_PAGE = """<!DOCTYPE html>
       outline-offset: 2px;
     }
 
+    .visually-hidden {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
     .container {
       max-width: 1080px;
       margin: 0 auto;
@@ -160,6 +173,15 @@ HTML_PAGE = """<!DOCTYPE html>
       gap: 8px;
     }
 
+    .mode-pill {
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
     .controls {
       display: flex;
       flex-wrap: wrap;
@@ -179,6 +201,7 @@ HTML_PAGE = """<!DOCTYPE html>
       font: inherit;
       cursor: pointer;
       min-block-size: 36px;
+      min-inline-size: 36px;
       padding: 6px 12px;
       border: 1px solid var(--border);
       border-radius: 8px;
@@ -197,6 +220,29 @@ HTML_PAGE = """<!DOCTYPE html>
       background: var(--accent);
       color: #ffffff;
       font-weight: 600;
+    }
+
+    .copy {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tip {
+      font-size: 0.84rem;
+      color: var(--muted);
+      opacity: 0;
+      transition: opacity 0.15s ease;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tip { transition: none; }
+    }
+
+    .copy-button[data-copied] + .tip,
+    .copy-button[data-failed] + .tip {
+      opacity: 1;
     }
 
     .filter-bar {
@@ -396,14 +442,18 @@ HTML_PAGE = """<!DOCTYPE html>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <h1>kultur — Лента афиши</h1>
+      <h1>kultur — Лента афиши <span id="mode-pill" class="mode-pill">загрузка…</span></h1>
       <div class="controls">
         <div class="seg-group" role="group" aria-label="Кто отмечает">
           <button type="button" id="who-ivan" aria-pressed="true">Я (Иван)</button>
           <button type="button" id="who-arina" aria-pressed="false">Арина</button>
         </div>
-        <button type="button" id="btn-refresh">Обновить из Google</button>
-        <button type="button" id="btn-sync">Подтянуть афиши площадок</button>
+        <button type="button" id="btn-refresh">Обновить</button>
+        <button type="button" id="btn-sync" hidden>Подтянуть афиши площадок</button>
+        <span class="copy">
+          <button type="button" class="copy-button" command="--copy" commandfor="export-summary">Скопировать отметки</button>
+          <span class="tip" role="status"></span>
+        </span>
       </div>
     </div>
   </header>
@@ -437,6 +487,7 @@ HTML_PAGE = """<!DOCTYPE html>
     </section>
 
     <p id="status-banner" class="status-banner" aria-live="polite">Загружаю события из календаря kultur...</p>
+    <textarea id="export-summary" class="visually-hidden" readonly aria-label="Сводка отмеченных событий"></textarea>
 
     <ul id="events-grid" class="grid"></ul>
   </main>
@@ -451,14 +502,20 @@ HTML_PAGE = """<!DOCTYPE html>
   </dialog>
 
   <script>
+    const STORAGE_KEY = 'kultur_local_marks_v1';
     const state = {
+      mode: 'live',
       person: 'ivan',
       events: [],
       pendingDeleteId: null,
+      generatedAt: null,
     };
 
     const gridEl = document.getElementById('events-grid');
     const bannerEl = document.getElementById('status-banner');
+    const pillEl = document.getElementById('mode-pill');
+    const syncBtnEl = document.getElementById('btn-sync');
+    const exportEl = document.getElementById('export-summary');
     const searchEl = document.getElementById('filter-search');
     const statusEl = document.getElementById('filter-status');
     const daysEl = document.getElementById('filter-days');
@@ -466,6 +523,20 @@ HTML_PAGE = """<!DOCTYPE html>
 
     function setBanner(msg) {
       bannerEl.textContent = msg;
+    }
+
+    function readLocalMarks() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      } catch {
+        return {};
+      }
+    }
+
+    function writeLocalMarks(map) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+      } catch {}
     }
 
     function safeExternalUrl(raw) {
@@ -514,6 +585,13 @@ HTML_PAGE = """<!DOCTYPE html>
     }
 
     function matchesFilters(ev) {
+      const now = Date.now();
+      const maxMs = now + Number(daysEl.value || '30') * 86400 * 1000;
+      if (state.mode === 'static' && ev.start) {
+        const startMs = new Date(ev.start).getTime();
+        const endMs = ev.end ? new Date(ev.end).getTime() : startMs;
+        if (endMs < now - 3600 * 1000 || startMs > maxMs) return false;
+      }
       const q = searchEl.value.trim().toLowerCase();
       if (q) {
         const hay = `${ev.title} ${ev.location} ${ev.description}`.toLowerCase();
@@ -530,6 +608,16 @@ HTML_PAGE = """<!DOCTYPE html>
       }
       if (mode === 'skip') return m[state.person] !== 'skip';
       return true;
+    }
+
+    function refreshExportSummary() {
+      const lines = [];
+      for (const ev of state.events) {
+        const { ivan, arina } = ev.marks;
+        if (ivan === 'none' && arina === 'none') continue;
+        lines.push(`${ev.start.slice(0, 16)} | ${ev.title} | И:${ivan} А:${arina} | id:${ev.id}`);
+      }
+      exportEl.value = lines.length ? lines.join('\\n') : 'Пока нет отмеченных мероприятий.';
     }
 
     function render() {
@@ -611,32 +699,72 @@ HTML_PAGE = """<!DOCTYPE html>
         }
         footer.append(links);
 
-        const delBtn = document.createElement('button');
-        delBtn.type = 'button';
-        delBtn.className = 'btn-link-danger';
-        delBtn.textContent = 'Удалить';
-        delBtn.addEventListener('click', () => askDelete(ev));
-        footer.append(delBtn);
+        if (state.mode === 'live') {
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = 'btn-link-danger';
+          delBtn.textContent = 'Удалить';
+          delBtn.addEventListener('click', () => askDelete(ev));
+          footer.append(delBtn);
+        }
 
         li.append(meta, title, loc, desc, badges, actions, footer);
         gridEl.append(li);
       }
-      setBanner(`Показано ${visible.length} из ${state.events.length} событий в kultur.`);
+      refreshExportSummary();
+      if (state.mode === 'static') {
+        setBanner(`Показано ${visible.length} событий (снимок афиши: ${state.generatedAt || 'актуален'}). Отметки сохраняются локально в браузере.`);
+      } else {
+        setBanner(`Показано ${visible.length} из ${state.events.length} событий в kultur.`);
+      }
     }
 
     async function loadEvents() {
-      setBanner('Загружаю события из Google Календаря...');
-      const resp = await fetch(`/api/events?days=${encodeURIComponent(daysEl.value)}`);
-      const data = await resp.json();
-      if (!resp.ok) {
-        setBanner(`Ошибка загрузки: ${data.error || resp.status}`);
-        return;
+      setBanner('Загружаю события...');
+      try {
+        const resp = await fetch(`/api/events?days=${encodeURIComponent(daysEl.value)}`);
+        if (resp.ok) {
+          const data = await resp.json();
+          state.mode = 'live';
+          pillEl.textContent = 'онлайн · Google Календарь';
+          syncBtnEl.hidden = false;
+          state.events = data.events || [];
+          render();
+          return;
+        }
+      } catch {}
+
+      try {
+        const resp = await fetch('./data/events.json');
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+        state.mode = 'static';
+        pillEl.textContent = 'GitHub Pages';
+        syncBtnEl.hidden = true;
+        state.generatedAt = data.generated_at ? new Date(data.generated_at).toLocaleString('ru-RU') : '';
+        const localMarks = readLocalMarks();
+        state.events = (data.events || []).map((ev) => ({
+          ...ev,
+          marks: { ...ev.marks, ...(localMarks[ev.id] || {}) },
+        }));
+        render();
+      } catch (err) {
+        setBanner(`Не удалось загрузить события: ${err.message || err}`);
       }
-      state.events = data.events || [];
-      render();
     }
 
     async function markEvent(eventId, status) {
+      if (state.mode === 'static') {
+        const idx = state.events.findIndex((e) => e.id === eventId);
+        if (idx < 0) return;
+        state.events[idx].marks[state.person] = status;
+        const localMarks = readLocalMarks();
+        localMarks[eventId] = { ...(localMarks[eventId] || {}), [state.person]: status };
+        writeLocalMarks(localMarks);
+        render();
+        return;
+      }
+
       setBanner('Сохраняю отметку в Google Календарь...');
       const resp = await fetch('/api/mark', {
         method: 'POST',
@@ -698,7 +826,7 @@ HTML_PAGE = """<!DOCTYPE html>
     });
 
     document.getElementById('btn-refresh').addEventListener('click', loadEvents);
-    document.getElementById('btn-sync').addEventListener('click', async () => {
+    syncBtnEl.addEventListener('click', async () => {
       setBanner('Собираю новые анонсы с 5 площадок...');
       const resp = await fetch('/api/sync', { method: 'POST' });
       const data = await resp.json();
@@ -710,9 +838,59 @@ HTML_PAGE = """<!DOCTYPE html>
       setBanner(`Афиши обновлены: добавлено ${data.created}, пропущено ${data.skipped}.`);
     });
 
+    const copyTimers = new WeakMap();
+    let lastCopyMsg = '';
+    function reportCopy(button, ok) {
+      const tip = button.nextElementSibling;
+      clearTimeout(copyTimers.get(button));
+      button.removeAttribute('data-copied');
+      button.removeAttribute('data-failed');
+      let message = ok ? 'Скопировано' : 'Не удалось скопировать';
+      if (message === lastCopyMsg) message += '\\u00A0';
+      lastCopyMsg = message;
+      tip.textContent = '';
+      void button.offsetWidth;
+      button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+      requestAnimationFrame(() => (tip.textContent = message));
+      copyTimers.set(button, setTimeout(() => {
+        button.removeAttribute('data-copied');
+        button.removeAttribute('data-failed');
+        tip.textContent = '';
+      }, 2200));
+    }
+
+    async function handleCopy(button, target) {
+      refreshExportSummary();
+      const text = target.matches('input, textarea') ? target.value : target.innerText.trim();
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        reportCopy(button, true);
+      } catch {
+        reportCopy(button, false);
+      }
+    }
+
+    document.addEventListener('command', (event) => {
+      if (event.command.startsWith('--copy')) handleCopy(event.source, event.target);
+    }, true);
+
+    if (!('CommandEvent' in window)) {
+      document.addEventListener('click', (event) => {
+        if (event.defaultPrevented) return;
+        const button = event.target.closest('button[command^="--copy"]');
+        if (!button) return;
+        const target = document.getElementById(button.getAttribute('commandfor'));
+        if (target) handleCopy(button, target);
+      });
+    }
+
     searchEl.addEventListener('input', render);
     statusEl.addEventListener('change', render);
-    daysEl.addEventListener('change', loadEvents);
+    daysEl.addEventListener('change', () => {
+      if (state.mode === 'live') loadEvents();
+      else render();
+    });
 
     loadEvents();
   </script>
@@ -732,11 +910,22 @@ def _short_description(description: str) -> str:
     return cleaned
 
 
-def serialize_calendar_event(item: dict[str, Any]) -> dict[str, Any]:
+def sanitize_public_text(text: str) -> str:
+    """Scrub personal emails, phone numbers, and Zoom passcodes before public export."""
+    cleaned = re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", "[email в календаре]", text)
+    cleaned = re.sub(r"\b07\d{8}\b", "[номер в календаре]", cleaned)
+    cleaned = re.sub(r"(?i)(Пароль:\s*)\S+", r"\1[в календаре]", cleaned)
+    cleaned = re.sub(r"(\?pwd=)[^&\s|]+", r"\1[в календаре]", cleaned)
+    return cleaned
+
+
+def serialize_calendar_event(item: dict[str, Any], public_safe: bool = False) -> dict[str, Any]:
     """Convert raw Google Calendar JSON into a UI-ready card dictionary."""
     raw_summary = str(item.get("summary") or "")
     marks, base_title = parse_marked_summary(raw_summary)
     raw_desc = str(item.get("description") or "")
+    if public_safe:
+        raw_desc = sanitize_public_text(raw_desc)
     start_obj = item.get("start") or {}
     end_obj = item.get("end") or {}
     return {
@@ -754,6 +943,81 @@ def serialize_calendar_event(item: dict[str, Any]) -> dict[str, Any]:
         "html_link": str(item.get("htmlLink") or ""),
         "recurring": bool(item.get("recurringEventId") or item.get("recurrence")),
     }
+
+
+def _scraped_to_serialized(ev: ConcertEvent) -> dict[str, Any]:
+    """Convert a scraped ConcertEvent into the static JSON card schema."""
+    desc = sanitize_public_text(ev.format_description())
+    return {
+        "id": f"scraped:{ev.url}",
+        "summary": ev.title,
+        "title": ev.title,
+        "marks": {"ivan": "none", "arina": "none"},
+        "color_id": "",
+        "start": ev.start.astimezone(STOCKHOLM_TZ).isoformat(),
+        "end": ev.end.astimezone(STOCKHOLM_TZ).isoformat(),
+        "location": ev.location,
+        "description": desc,
+        "short_description": _short_description(desc),
+        "source_url": ev.url,
+        "html_link": "",
+        "recurring": False,
+    }
+
+
+def export_static_site(
+    out_dir: Path,
+    days: int = 180,
+    calendar_id: str = DEFAULT_CALENDAR_ID,
+    source: str = "auto",
+    runner: CommandRunner = default_runner,
+) -> Path:
+    """Export static GitHub Pages bundle (index.html + data/events.json) to out_dir."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    data_dir = out_dir / "data"
+    data_dir.mkdir(parents=True, exist_ok=True)
+    data_file = data_dir / "events.json"
+
+    serialized: list[dict[str, Any]] = []
+    if source in ("auto", "calendar"):
+        try:
+            today = datetime.now(STOCKHOLM_TZ).date()
+            items = list_existing_events(
+                calendar_id,
+                today,
+                today + timedelta(days=days),
+                runner=runner,
+            )
+            serialized = [serialize_calendar_event(item, public_safe=True) for item in items]
+        except Exception:
+            if source == "calendar":
+                raise
+
+    if not serialized:
+        scraped, _ = fetch_all_venues(horizon_days=days)
+        serialized = [_scraped_to_serialized(ev) for ev in scraped]
+        # Preserve recurring/manual entries already present in an existing events.json
+        if data_file.is_file():
+            try:
+                prev = json.loads(data_file.read_text(encoding="utf-8")).get("events", [])
+                seen_src = {ev.get("source_url") for ev in serialized if ev.get("source_url")}
+                for old in prev:
+                    if old.get("recurring") or (
+                        not old.get("source_url") and old.get("source_url") not in seen_src
+                    ):
+                        serialized.append(old)
+            except Exception:
+                pass
+        serialized.sort(key=lambda e: str(e.get("start") or ""))
+
+    (out_dir / ".nojekyll").write_text("", encoding="utf-8")
+    (out_dir / "index.html").write_text(HTML_PAGE, encoding="utf-8")
+    payload = {
+        "generated_at": datetime.now(STOCKHOLM_TZ).isoformat(),
+        "events": serialized,
+    }
+    data_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return out_dir
 
 
 def make_handler(
