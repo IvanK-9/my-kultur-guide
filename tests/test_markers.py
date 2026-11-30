@@ -94,6 +94,8 @@ class MarkerTests(unittest.TestCase):
             with urllib.request.urlopen(f"http://127.0.0.1:{port}/") as resp:
                 html = resp.read().decode("utf-8")
                 self.assertIn("kultur — Лента афиши", html)
+                self.assertIn("Возникли изменения, сохраните и отправьте другу свой выбор", html)
+                self.assertIn("is-dirty", html)
 
             with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/events?days=30") as resp:
                 data = json.loads(resp.read().decode("utf-8"))

@@ -58,6 +58,16 @@ HTML_PAGE = """<!DOCTYPE html>
       --skip-fg-dark: #94a3b8;
       --danger-light: #b91c1c;
       --danger-dark: #f87171;
+      --dirty-bg-light: #b45309;
+      --dirty-bg-dark: #f59e0b;
+      --dirty-fg-light: #ffffff;
+      --dirty-fg-dark: #111318;
+      --dirty-banner-bg-light: #fef3c7;
+      --dirty-banner-bg-dark: #3b2607;
+      --dirty-banner-fg-light: #78350f;
+      --dirty-banner-fg-dark: #fde68a;
+      --dirty-banner-border-light: #d97706;
+      --dirty-banner-border-dark: #f59e0b;
 
       --bg: var(--bg-light);
       --surface: var(--surface-light);
@@ -72,6 +82,11 @@ HTML_PAGE = """<!DOCTYPE html>
       --skip-bg: var(--skip-bg-light);
       --skip-fg: var(--skip-fg-light);
       --danger: var(--danger-light);
+      --dirty-bg: var(--dirty-bg-light);
+      --dirty-fg: var(--dirty-fg-light);
+      --dirty-banner-bg: var(--dirty-banner-bg-light);
+      --dirty-banner-fg: var(--dirty-banner-fg-light);
+      --dirty-banner-border: var(--dirty-banner-border-light);
 
       color-scheme: light dark;
       accent-color: var(--accent);
@@ -92,6 +107,11 @@ HTML_PAGE = """<!DOCTYPE html>
         --skip-bg: var(--skip-bg-dark);
         --skip-fg: var(--skip-fg-dark);
         --danger: var(--danger-dark);
+        --dirty-bg: var(--dirty-bg-dark);
+        --dirty-fg: var(--dirty-fg-dark);
+        --dirty-banner-bg: var(--dirty-banner-bg-dark);
+        --dirty-banner-fg: var(--dirty-banner-fg-dark);
+        --dirty-banner-border: var(--dirty-banner-border-dark);
       }
     }
 
@@ -110,6 +130,11 @@ HTML_PAGE = """<!DOCTYPE html>
         --skip-bg: light-dark(var(--skip-bg-light), var(--skip-bg-dark));
         --skip-fg: light-dark(var(--skip-fg-light), var(--skip-fg-dark));
         --danger: light-dark(var(--danger-light), var(--danger-dark));
+        --dirty-bg: light-dark(var(--dirty-bg-light), var(--dirty-bg-dark));
+        --dirty-fg: light-dark(var(--dirty-fg-light), var(--dirty-fg-dark));
+        --dirty-banner-bg: light-dark(var(--dirty-banner-bg-light), var(--dirty-banner-bg-dark));
+        --dirty-banner-fg: light-dark(var(--dirty-banner-fg-light), var(--dirty-banner-fg-dark));
+        --dirty-banner-border: light-dark(var(--dirty-banner-border-light), var(--dirty-banner-border-dark));
       }
     }
 
@@ -243,6 +268,33 @@ HTML_PAGE = """<!DOCTYPE html>
     .copy-button[data-copied] + .tip,
     .copy-button[data-failed] + .tip {
       opacity: 1;
+    }
+
+    .copy-button.is-dirty {
+      background: var(--dirty-bg);
+      color: var(--dirty-fg);
+      border-color: var(--dirty-banner-border);
+      font-weight: 700;
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--dirty-bg) 28%, transparent);
+    }
+
+    .dirty-banner {
+      margin: 0 0 16px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 2px solid var(--dirty-banner-border);
+      background: var(--dirty-banner-bg);
+      color: var(--dirty-banner-fg);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-weight: 600;
+    }
+
+    .dirty-banner[hidden] {
+      display: none;
     }
 
     .filter-bar {
@@ -451,7 +503,7 @@ HTML_PAGE = """<!DOCTYPE html>
         <button type="button" id="btn-refresh">Обновить</button>
         <button type="button" id="btn-sync" hidden>Подтянуть афиши площадок</button>
         <span class="copy">
-          <button type="button" class="copy-button" command="--copy" commandfor="export-summary">Скопировать отметки</button>
+          <button type="button" id="btn-copy-top" class="copy-button" command="--copy" commandfor="export-summary">Скопировать отметки</button>
           <span class="tip" role="status"></span>
         </span>
       </div>
@@ -486,6 +538,14 @@ HTML_PAGE = """<!DOCTYPE html>
       </div>
     </section>
 
+    <div id="dirty-banner" class="dirty-banner" role="status" hidden>
+      <span>⚠️ Возникли изменения, сохраните и отправьте другу свой выбор.</span>
+      <span class="copy">
+        <button type="button" class="copy-button is-dirty" command="--copy" commandfor="export-summary">Скопировать отметки</button>
+        <span class="tip" role="status"></span>
+      </span>
+    </div>
+
     <p id="status-banner" class="status-banner" aria-live="polite">Загружаю события из календаря kultur...</p>
     <textarea id="export-summary" class="visually-hidden" readonly aria-label="Сводка отмеченных событий"></textarea>
 
@@ -503,16 +563,20 @@ HTML_PAGE = """<!DOCTYPE html>
 
   <script>
     const STORAGE_KEY = 'kultur_local_marks_v1';
+    const DIRTY_KEY = 'kultur_dirty_v1';
     const state = {
       mode: 'live',
       person: 'ivan',
       events: [],
       pendingDeleteId: null,
       generatedAt: null,
+      dirty: false,
     };
 
     const gridEl = document.getElementById('events-grid');
     const bannerEl = document.getElementById('status-banner');
+    const dirtyBannerEl = document.getElementById('dirty-banner');
+    const copyTopBtnEl = document.getElementById('btn-copy-top');
     const pillEl = document.getElementById('mode-pill');
     const syncBtnEl = document.getElementById('btn-sync');
     const exportEl = document.getElementById('export-summary');
@@ -523,6 +587,21 @@ HTML_PAGE = """<!DOCTYPE html>
 
     function setBanner(msg) {
       bannerEl.textContent = msg;
+    }
+
+    function setDirty(isDirty, persist = true) {
+      state.dirty = Boolean(isDirty);
+      dirtyBannerEl.hidden = !state.dirty;
+      copyTopBtnEl.classList.toggle('is-dirty', state.dirty);
+      copyTopBtnEl.textContent = state.dirty
+        ? 'Скопировать отметки (есть изменения!)'
+        : 'Скопировать отметки';
+      if (persist && state.mode === 'static') {
+        try {
+          if (state.dirty) localStorage.setItem(DIRTY_KEY, '1');
+          else localStorage.removeItem(DIRTY_KEY);
+        } catch {}
+      }
     }
 
     function readLocalMarks() {
@@ -747,6 +826,9 @@ HTML_PAGE = """<!DOCTYPE html>
           ...ev,
           marks: { ...ev.marks, ...(localMarks[ev.id] || {}) },
         }));
+        try {
+          setDirty(localStorage.getItem(DIRTY_KEY) === '1', false);
+        } catch {}
         render();
       } catch (err) {
         setBanner(`Не удалось загрузить события: ${err.message || err}`);
@@ -761,6 +843,7 @@ HTML_PAGE = """<!DOCTYPE html>
         const localMarks = readLocalMarks();
         localMarks[eventId] = { ...(localMarks[eventId] || {}), [state.person]: status };
         writeLocalMarks(localMarks);
+        setDirty(true);
         render();
         return;
       }
@@ -778,6 +861,7 @@ HTML_PAGE = """<!DOCTYPE html>
       }
       const idx = state.events.findIndex((e) => e.id === eventId);
       if (idx >= 0) state.events[idx] = data.event;
+      setDirty(true, false);
       render();
     }
 
@@ -866,6 +950,7 @@ HTML_PAGE = """<!DOCTYPE html>
       try {
         await navigator.clipboard.writeText(text);
         reportCopy(button, true);
+        setDirty(false);
       } catch {
         reportCopy(button, false);
       }
