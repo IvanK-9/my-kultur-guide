@@ -207,7 +207,7 @@ def parse_kollektivet_detail(html_text: str) -> tuple[str | None, str | None]:
     if vad_match:
         genres = _strip_tags(vad_match.group(1))
         if genres:
-            parts.append(f"Жанр/формат: {genres}")
+            parts.append(f"Genre: {genres}")
 
     price_match = re.search(
         r'<td[^>]*class="key"[^>]*>\s*Pris\s*</td>\s*<td[^>]*class="value"[^>]*>(.*?)</td>',
@@ -217,7 +217,7 @@ def parse_kollektivet_detail(html_text: str) -> tuple[str | None, str | None]:
     if price_match:
         price = _strip_tags(price_match.group(1))
         if price:
-            parts.append(f"Цена: {price}")
+            parts.append(f"Price: {price}")
 
     meta_match = re.search(
         r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)["\']',
@@ -416,7 +416,11 @@ def parse_nortic_organizer_cards(
 
         loc_parts = [p for p in [stage, city] if p]
         location = f"{', '.join(loc_parts)} ({venue_label})" if loc_parts else venue_label
-        detail_text = f"Спектакль ({venue_label}): {subtitle}" if subtitle else f"Спектакль ({venue_label})"
+        detail_text = (
+            f"Theatre in Russian ({venue_label}): {subtitle}"
+            if subtitle
+            else f"Theatre in Russian ({venue_label})"
+        )
 
         events.append(
             ConcertEvent(
@@ -518,9 +522,9 @@ def parse_meetup_apollo_events(
         clean_desc = re.sub(r"[*_`]+", "", raw_desc)
         clean_desc = re.sub(r"\s+", " ", clean_desc).strip()
         summary_desc = (
-            f"Разговорный клуб (Meetup) — общение и практика разных языков. {clean_desc[:200]}"
+            f"Language exchange & social meetup (Stockholm Polyglots). {clean_desc[:200]}"
             if clean_desc
-            else "Разговорный клуб (Meetup) — общение и практика разных языков."
+            else "Language exchange & social meetup (Stockholm Polyglots)."
         )
         events.append(
             ConcertEvent(

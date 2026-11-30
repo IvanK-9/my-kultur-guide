@@ -157,7 +157,7 @@ class ScraperTests(unittest.TestCase):
         self.assertEqual(ev.location, "Trolls Hornsgatan, Hornsgatan 66b, 118 21 Stockholm")
         self.assertEqual(ev.start, datetime(2026, 12, 8, 19, 0, tzinfo=STOCKHOLM_TZ))
         self.assertEqual(ev.end, datetime(2026, 12, 8, 21, 30, tzinfo=STOCKHOLM_TZ))
-        self.assertIn("Разговорный клуб", ev.details or "")
+        self.assertIn("Language exchange", ev.details or "")
 
     def test_parse_kollektivet_detail(self) -> None:
         html_page = """
@@ -172,8 +172,8 @@ class ScraperTests(unittest.TestCase):
         </body></html>
         """
         details, ticket_url = parse_kollektivet_detail(html_page)
-        self.assertIn("Жанр/формат: Konsert, Psykedelisk rock, Shoegaze", details or "")
-        self.assertIn("Цена: Fri Entré", details or "")
+        self.assertIn("Genre: Konsert, Psykedelisk rock, Shoegaze", details or "")
+        self.assertIn("Price: Fri Entré", details or "")
         self.assertIn("Finska Polymoon", details or "")
         self.assertEqual(ticket_url, "https://tickets.nortic.se/ticket/show/12345")
 

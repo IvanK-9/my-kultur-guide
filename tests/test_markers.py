@@ -25,18 +25,27 @@ from kultur_bot.web_server import export_static_site, make_handler, sanitize_pub
 
 class MarkerTests(unittest.TestCase):
     def test_parse_and_format_markers_roundtrip(self) -> None:
-        marks, title = parse_marked_summary("[И👀 А✅] Fatboy")
-        self.assertEqual(marks, {"ivan": "interested", "arina": "going"})
+        marks, title = parse_marked_summary("[И👀 А✅ J👀] Fatboy")
+        self.assertEqual(marks, {"ivan": "interested", "arina": "going", "jan": "interested"})
         self.assertEqual(title, "Fatboy")
-        self.assertEqual(format_marked_summary(marks, title), "[И👀 А✅] Fatboy")
-        self.assertEqual(strip_markers("[И✖] Weapon"), "Weapon")
+        self.assertEqual(format_marked_summary(marks, title), "[И👀 А✅ J👀] Fatboy")
+        self.assertEqual(strip_markers("[И✖ J✅] Weapon"), "Weapon")
         self.assertEqual(strip_markers("[Encore] Weapon"), "[Encore] Weapon")
 
     def test_resolve_color_priority(self) -> None:
-        self.assertEqual(resolve_color_id({"ivan": "interested", "arina": "going"}), COLOR_GOING)
-        self.assertEqual(resolve_color_id({"ivan": "interested", "arina": "skip"}), COLOR_INTERESTED)
-        self.assertEqual(resolve_color_id({"ivan": "skip", "arina": "none"}), COLOR_SKIP)
-        self.assertIsNone(resolve_color_id({"ivan": "none", "arina": "none"}))
+        self.assertEqual(
+            resolve_color_id({"ivan": "interested", "arina": "going", "jan": "none"}),
+            COLOR_GOING,
+        )
+        self.assertEqual(
+            resolve_color_id({"ivan": "interested", "arina": "skip", "jan": "none"}),
+            COLOR_INTERESTED,
+        )
+        self.assertEqual(
+            resolve_color_id({"ivan": "skip", "arina": "none", "jan": "none"}),
+            COLOR_SKIP,
+        )
+        self.assertIsNone(resolve_color_id({"ivan": "none", "arina": "none", "jan": "none"}))
 
     def test_set_event_mark_updates_summary_and_color(self) -> None:
         calls: list[list[str]] = []
@@ -63,6 +72,8 @@ class MarkerTests(unittest.TestCase):
         updated = set_event_mark("ev1", "arina", "going", runner=fake_runner)
         self.assertEqual(updated["summary"], "[И👀 А✅] Fatboy")
         self.assertEqual(updated["colorId"], COLOR_GOING)
+        updated_jan = set_event_mark("ev1", "jan", "interested", runner=fake_runner)
+        self.assertEqual(updated_jan["summary"], "[И👀 А✅ J👀] Fatboy")
 
     def test_web_handler_get_and_mark(self) -> None:
         ev = {
@@ -95,6 +106,8 @@ class MarkerTests(unittest.TestCase):
                 html = resp.read().decode("utf-8")
                 self.assertIn("kultur — Лента афиши", html)
                 self.assertIn("Возникли изменения, сохраните и отправьте другу свой выбор", html)
+                self.assertIn("Unsaved changes", html)
+                self.assertIn("who-jan", html)
                 self.assertIn("is-dirty", html)
 
             with urllib.request.urlopen(f"http://127.0.0.1:{port}/api/events?days=30") as resp:

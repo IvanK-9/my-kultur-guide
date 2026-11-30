@@ -95,12 +95,12 @@ class ConcertEvent:
 
     def format_description(self) -> str:
         """Build a single-line description safe for Windows CLI wrappers."""
-        parts = [f"Площадка: {self.venue}"]
+        parts = [f"Venue: {self.venue}"]
         if self.details:
             clean_details = re.sub(r"[\r\n]+", " | ", self.details).strip()
             if clean_details:
                 parts.append(clean_details)
         if self.ticket_url and self.ticket_url != self.url:
-            parts.append(f"Билеты: {self.ticket_url}")
+            parts.append(f"Tickets: {self.ticket_url}")
         parts.append(self.source_marker)
         return " | ".join(parts)

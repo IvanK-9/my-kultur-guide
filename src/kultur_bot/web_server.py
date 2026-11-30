@@ -238,7 +238,7 @@ HTML_PAGE = """<!DOCTYPE html>
       border: 0;
       border-radius: 0;
       background: transparent;
-      padding: 6px 14px;
+      padding: 6px 12px;
     }
 
     .seg-group button[aria-pressed="true"] {
@@ -494,14 +494,19 @@ HTML_PAGE = """<!DOCTYPE html>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <h1>kultur — Лента афиши <span id="mode-pill" class="mode-pill">загрузка…</span></h1>
+      <h1><span id="heading-title">kultur — Лента афиши</span> <span id="mode-pill" class="mode-pill">…</span></h1>
       <div class="controls">
-        <div class="seg-group" role="group" aria-label="Кто отмечает">
-          <button type="button" id="who-ivan" aria-pressed="true">Я (Иван)</button>
+        <div class="seg-group" role="group" id="who-group" aria-label="Кто отмечает">
+          <button type="button" id="who-ivan" aria-pressed="true">Иван</button>
           <button type="button" id="who-arina" aria-pressed="false">Арина</button>
+          <button type="button" id="who-jan" aria-pressed="false">Jan</button>
+        </div>
+        <div class="seg-group" role="group" aria-label="Language">
+          <button type="button" id="lang-ru" aria-pressed="true">RU</button>
+          <button type="button" id="lang-en" aria-pressed="false">EN</button>
         </div>
         <button type="button" id="btn-refresh">Обновить</button>
-        <button type="button" id="btn-sync" hidden>Подтянуть афиши площадок</button>
+        <button type="button" id="btn-sync" hidden>Подтянуть афиши</button>
         <span class="copy">
           <button type="button" id="btn-copy-top" class="copy-button" command="--copy" commandfor="export-summary">Скопировать отметки</button>
           <span class="tip" role="status"></span>
@@ -511,37 +516,37 @@ HTML_PAGE = """<!DOCTYPE html>
   </header>
 
   <main class="container">
-    <section class="filter-bar" aria-label="Фильтры">
+    <section class="filter-bar" id="filter-bar" aria-label="Фильтры">
       <div class="field">
-        <label for="filter-search">Поиск</label>
-        <input id="filter-search" type="search" placeholder="Группа, храм, жанр...">
+        <label for="filter-search" id="lbl-search">Поиск</label>
+        <input id="filter-search" type="search" placeholder="Группа, жанр, площадка...">
       </div>
       <div class="field">
-        <label for="filter-status">Статус</label>
+        <label for="filter-status" id="lbl-status">Статус</label>
         <select id="filter-status">
           <option value="all">Все предстоящие</option>
           <option value="unmarked">Ещё не смотрели</option>
           <option value="interested">Интересно 👀</option>
           <option value="going">Приду ✅</option>
-          <option value="both">Совпали у обоих 🔥</option>
+          <option value="both">Совпало у друзей 🔥</option>
           <option value="skip">Скрыть «Не приду»</option>
         </select>
       </div>
       <div class="field">
-        <label for="filter-days">Горизонт</label>
+        <label for="filter-days" id="lbl-days">Горизонт</label>
         <select id="filter-days">
-          <option value="14">14 дней</option>
-          <option value="30" selected>30 дней</option>
-          <option value="90">90 дней</option>
-          <option value="180">180 дней</option>
+          <option value="14">14</option>
+          <option value="30" selected>30</option>
+          <option value="90">90</option>
+          <option value="180">180</option>
         </select>
       </div>
     </section>
 
     <div id="dirty-banner" class="dirty-banner" role="status" hidden>
-      <span>⚠️ Возникли изменения, сохраните и отправьте другу свой выбор.</span>
+      <span id="dirty-text">⚠️ Возникли изменения, сохраните и отправьте другу свой выбор.</span>
       <span class="copy">
-        <button type="button" class="copy-button is-dirty" command="--copy" commandfor="export-summary">Скопировать отметки</button>
+        <button type="button" id="btn-copy-banner" class="copy-button is-dirty" command="--copy" commandfor="export-summary">Скопировать отметки</button>
         <span class="tip" role="status"></span>
       </span>
     </div>
@@ -564,12 +569,122 @@ HTML_PAGE = """<!DOCTYPE html>
   <script>
     const STORAGE_KEY = 'kultur_local_marks_v1';
     const DIRTY_KEY = 'kultur_dirty_v1';
+    const LANG_KEY = 'kultur_lang_v1';
+
+    const I18N = {
+      ru: {
+        pageTitle: 'kultur — Афиша и отметки',
+        heading: 'kultur — Лента афиши',
+        whoLabel: 'Кто отмечает',
+        names: { ivan: 'Иван', arina: 'Арина', jan: 'Jan' },
+        refresh: 'Обновить',
+        sync: 'Подтянуть афиши',
+        copy: 'Скопировать отметки',
+        copyDirty: 'Скопировать отметки (есть изменения!)',
+        dirtyText: '⚠️ Возникли изменения, сохраните и отправьте другу свой выбор.',
+        copied: 'Скопировано',
+        copyFailed: 'Не удалось скопировать',
+        searchLabel: 'Поиск',
+        searchPh: 'Группа, жанр, площадка...',
+        statusLabel: 'Статус',
+        daysLabel: 'Горизонт (дней)',
+        statusOpts: {
+          all: 'Все предстоящие',
+          unmarked: 'Ещё не смотрели',
+          interested: 'Интересно 👀',
+          going: 'Приду ✅',
+          both: 'Совпало у 2+ друзей 🔥',
+          skip: 'Скрыть «Не приду»',
+        },
+        loading: 'Загружаю события...',
+        saving: 'Сохраняю отметку в Google Календарь...',
+        deleting: 'Удаляю событие...',
+        syncing: 'Собираю новые анонсы с площадок...',
+        livePill: 'онлайн · Google Календарь',
+        staticPill: 'GitHub Pages',
+        recurring: '↻ Еженедельно',
+        noLoc: 'Локация не указана',
+        noDesc: 'Без описания',
+        badges: { going: '✅ Приду', interested: '👀 Интересно', skip: '✖ Не приду', none: '—' },
+        btns: { interested: '👀 Интересно', going: '✅ Приду', skip: '✖ Не приду', none: '↺ Снять отметку' },
+        gcalLink: 'Google Календарь',
+        srcLink: 'Афиша',
+        delBtn: 'Удалить',
+        delTitle: 'Удалить событие?',
+        delBody: (t) => `«${t}» будет удалено из календаря kultur.`,
+        cancel: 'Отмена',
+        bannerStatic: (v, dt) => `Показано ${v} событий (снимок: ${dt || 'актуален'}). Отметки сохраняются в браузере.`,
+        bannerLive: (v, total) => `Показано ${v} из ${total} событий в kultur.`,
+        bannerSync: (c, s) => `Афиши обновлены: добавлено ${c}, пропущено ${s}.`,
+        noMarksExport: 'Пока нет отмеченных мероприятий.',
+        locale: 'ru-RU',
+      },
+      en: {
+        pageTitle: 'kultur — Stockholm Events & Picks',
+        heading: 'kultur — Events Feed',
+        whoLabel: 'Who is marking',
+        names: { ivan: 'Ivan', arina: 'Arina', jan: 'Jan' },
+        refresh: 'Refresh',
+        sync: 'Sync venues',
+        copy: 'Copy marks',
+        copyDirty: 'Copy marks (unsaved changes!)',
+        dirtyText: '⚠️ Unsaved changes — copy your marks and send them to your friend.',
+        copied: 'Copied',
+        copyFailed: 'Copy failed',
+        searchLabel: 'Search',
+        searchPh: 'Band, genre, venue...',
+        statusLabel: 'Status',
+        daysLabel: 'Horizon (days)',
+        statusOpts: {
+          all: 'All upcoming',
+          unmarked: 'Unmarked',
+          interested: 'Interested 👀',
+          going: 'Going ✅',
+          both: '2+ friends interested/going 🔥',
+          skip: 'Hide "Skip"',
+        },
+        loading: 'Loading events...',
+        saving: 'Saving mark to Google Calendar...',
+        deleting: 'Deleting event...',
+        syncing: 'Scraping venues...',
+        livePill: 'live · Google Calendar',
+        staticPill: 'GitHub Pages',
+        recurring: '↻ Weekly',
+        noLoc: 'Location TBA',
+        noDesc: 'No description',
+        badges: { going: '✅ Going', interested: '👀 Interested', skip: '✖ Skip', none: '—' },
+        btns: { interested: '👀 Interested', going: '✅ Going', skip: '✖ Skip', none: '↺ Clear' },
+        gcalLink: 'Google Calendar',
+        srcLink: 'Event page',
+        delBtn: 'Delete',
+        delTitle: 'Delete event?',
+        delBody: (t) => `"${t}" will be removed from kultur calendar.`,
+        cancel: 'Cancel',
+        bannerStatic: (v, dt) => `Showing ${v} events (snapshot: ${dt || 'latest'}). Marks are stored locally in your browser.`,
+        bannerLive: (v, total) => `Showing ${v} of ${total} events in kultur.`,
+        bannerSync: (c, s) => `Venues synced: added ${c}, skipped ${s}.`,
+        noMarksExport: 'No marked events yet.',
+        locale: 'en-GB',
+      },
+    };
+
+    function detectInitialLang() {
+      const param = new URLSearchParams(window.location.search).get('lang');
+      if (param === 'en' || param === 'ru') return param;
+      try {
+        const saved = localStorage.getItem(LANG_KEY);
+        if (saved === 'en' || saved === 'ru') return saved;
+      } catch {}
+      return 'ru';
+    }
+
     const state = {
+      lang: detectInitialLang(),
       mode: 'live',
-      person: 'ivan',
+      person: detectInitialLang() === 'en' ? 'jan' : 'ivan',
       events: [],
       pendingDeleteId: null,
-      generatedAt: null,
+      generatedAtIso: null,
       dirty: false,
     };
 
@@ -577,6 +692,7 @@ HTML_PAGE = """<!DOCTYPE html>
     const bannerEl = document.getElementById('status-banner');
     const dirtyBannerEl = document.getElementById('dirty-banner');
     const copyTopBtnEl = document.getElementById('btn-copy-top');
+    const copyBannerBtnEl = document.getElementById('btn-copy-banner');
     const pillEl = document.getElementById('mode-pill');
     const syncBtnEl = document.getElementById('btn-sync');
     const exportEl = document.getElementById('export-summary');
@@ -585,17 +701,51 @@ HTML_PAGE = """<!DOCTYPE html>
     const daysEl = document.getElementById('filter-days');
     const dialogEl = document.getElementById('confirm-dialog');
 
+    function t(key) {
+      return I18N[state.lang][key];
+    }
+
     function setBanner(msg) {
       bannerEl.textContent = msg;
+    }
+
+    function applyTranslations() {
+      const tr = I18N[state.lang];
+      document.documentElement.lang = state.lang;
+      document.title = tr.pageTitle;
+      document.getElementById('heading-title').textContent = tr.heading;
+      document.getElementById('who-group').setAttribute('aria-label', tr.whoLabel);
+      document.getElementById('who-ivan').textContent = tr.names.ivan;
+      document.getElementById('who-arina').textContent = tr.names.arina;
+      document.getElementById('who-jan').textContent = tr.names.jan;
+      document.getElementById('lang-ru').setAttribute('aria-pressed', String(state.lang === 'ru'));
+      document.getElementById('lang-en').setAttribute('aria-pressed', String(state.lang === 'en'));
+      document.getElementById('who-ivan').setAttribute('aria-pressed', String(state.person === 'ivan'));
+      document.getElementById('who-arina').setAttribute('aria-pressed', String(state.person === 'arina'));
+      document.getElementById('who-jan').setAttribute('aria-pressed', String(state.person === 'jan'));
+      document.getElementById('btn-refresh').textContent = tr.refresh;
+      syncBtnEl.textContent = tr.sync;
+      copyBannerBtnEl.textContent = tr.copy;
+      document.getElementById('dirty-text').textContent = tr.dirtyText;
+      document.getElementById('lbl-search').textContent = tr.searchLabel;
+      searchEl.placeholder = tr.searchPh;
+      document.getElementById('lbl-status').textContent = tr.statusLabel;
+      document.getElementById('lbl-days').textContent = tr.daysLabel;
+      for (const opt of statusEl.options) {
+        if (tr.statusOpts[opt.value]) opt.textContent = tr.statusOpts[opt.value];
+      }
+      document.getElementById('dialog-title').textContent = tr.delTitle;
+      document.getElementById('dialog-cancel').textContent = tr.cancel;
+      document.getElementById('dialog-confirm').textContent = tr.delBtn;
+      pillEl.textContent = state.mode === 'static' ? tr.staticPill : tr.livePill;
+      setDirty(state.dirty, false);
     }
 
     function setDirty(isDirty, persist = true) {
       state.dirty = Boolean(isDirty);
       dirtyBannerEl.hidden = !state.dirty;
       copyTopBtnEl.classList.toggle('is-dirty', state.dirty);
-      copyTopBtnEl.textContent = state.dirty
-        ? 'Скопировать отметки (есть изменения!)'
-        : 'Скопировать отметки';
+      copyTopBtnEl.textContent = state.dirty ? t('copyDirty') : t('copy');
       if (persist && state.mode === 'static') {
         try {
           if (state.dirty) localStorage.setItem(DIRTY_KEY, '1');
@@ -631,11 +781,12 @@ HTML_PAGE = """<!DOCTYPE html>
 
     function formatDateRange(startIso, endIso) {
       if (!startIso) return '';
+      const loc = t('locale');
       const start = new Date(startIso);
-      const dayFmt = new Intl.DateTimeFormat('ru-RU', {
+      const dayFmt = new Intl.DateTimeFormat(loc, {
         weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Europe/Stockholm'
       });
-      const timeFmt = new Intl.DateTimeFormat('ru-RU', {
+      const timeFmt = new Intl.DateTimeFormat(loc, {
         hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Stockholm'
       });
       const endPart = endIso ? ' – ' + timeFmt.format(new Date(endIso)) : '';
@@ -643,24 +794,34 @@ HTML_PAGE = """<!DOCTYPE html>
     }
 
     function combinedCardClass(marks) {
-      if (marks.ivan === 'going' || marks.arina === 'going') return 'state-going';
-      if (marks.ivan === 'interested' || marks.arina === 'interested') return 'state-interested';
-      if (marks.ivan === 'skip' && marks.arina === 'skip') return 'state-skip';
+      const vals = [marks.ivan, marks.arina, marks.jan];
+      if (vals.includes('going')) return 'state-going';
+      if (vals.includes('interested')) return 'state-interested';
+      if (vals.every((v) => v === 'skip')) return 'state-skip';
       return '';
     }
 
     function statusBadge(label, status) {
-      const map = {
-        going: ['✅ Приду', 'going'],
-        interested: ['👀 Интересно', 'interested'],
-        skip: ['✖ Не приду', 'skip'],
-        none: ['— не отмечено', ''],
-      };
-      const [text, cls] = map[status] || map.none;
+      const map = t('badges');
+      const text = map[status] || map.none;
+      const cls = status && status !== 'none' ? status : '';
       const span = document.createElement('span');
       span.className = cls ? `badge ${cls}` : 'badge';
       span.textContent = `${label}: ${text}`;
       return span;
+    }
+
+    function localizeDescription(rawDesc) {
+      if (!rawDesc) return '';
+      if (state.lang !== 'en') return rawDesc;
+      const enSplit = rawDesc.match(/\bEN:\s*(.+)$/i);
+      if (enSplit) return enSplit[1].trim();
+      return rawDesc
+        .replace(/Площадка:/g, 'Venue:')
+        .replace(/Жанр\/формат:/g, 'Genre:')
+        .replace(/Цена:/g, 'Price:')
+        .replace(/Билеты:/g, 'Tickets:')
+        .replace(/Спектакль/g, 'Theatre');
     }
 
     function matchesFilters(ev) {
@@ -678,12 +839,12 @@ HTML_PAGE = """<!DOCTYPE html>
       }
       const mode = statusEl.value;
       const m = ev.marks;
-      if (mode === 'unmarked') return m.ivan === 'none' && m.arina === 'none';
-      if (mode === 'interested') return m.ivan === 'interested' || m.arina === 'interested';
-      if (mode === 'going') return m.ivan === 'going' || m.arina === 'going';
+      const vals = [m.ivan, m.arina, m.jan];
+      if (mode === 'unmarked') return vals.every((v) => v === 'none');
+      if (mode === 'interested') return vals.includes('interested');
+      if (mode === 'going') return vals.includes('going');
       if (mode === 'both') {
-        return (m.ivan === 'going' || m.ivan === 'interested') &&
-               (m.arina === 'going' || m.arina === 'interested');
+        return vals.filter((v) => v === 'going' || v === 'interested').length >= 2;
       }
       if (mode === 'skip') return m[state.person] !== 'skip';
       return true;
@@ -692,14 +853,15 @@ HTML_PAGE = """<!DOCTYPE html>
     function refreshExportSummary() {
       const lines = [];
       for (const ev of state.events) {
-        const { ivan, arina } = ev.marks;
-        if (ivan === 'none' && arina === 'none') continue;
-        lines.push(`${ev.start.slice(0, 16)} | ${ev.title} | И:${ivan} А:${arina} | id:${ev.id}`);
+        const { ivan, arina, jan } = ev.marks;
+        if (ivan === 'none' && arina === 'none' && jan === 'none') continue;
+        lines.push(`${ev.start.slice(0, 16)} | ${ev.title} | И:${ivan} А:${arina} J:${jan} | id:${ev.id}`);
       }
-      exportEl.value = lines.length ? lines.join('\\n') : 'Пока нет отмеченных мероприятий.';
+      exportEl.value = lines.length ? lines.join('\\n') : t('noMarksExport');
     }
 
     function render() {
+      const tr = I18N[state.lang];
       const visible = state.events.filter(matchesFilters);
       gridEl.replaceChildren();
       for (const ev of visible) {
@@ -713,7 +875,7 @@ HTML_PAGE = """<!DOCTYPE html>
         meta.append(timeSpan);
         if (ev.recurring) {
           const recSpan = document.createElement('span');
-          recSpan.textContent = '↻ Еженедельно';
+          recSpan.textContent = tr.recurring;
           meta.append(recSpan);
         }
 
@@ -723,25 +885,29 @@ HTML_PAGE = """<!DOCTYPE html>
 
         const loc = document.createElement('p');
         loc.className = 'card-loc';
-        loc.textContent = ev.location || 'Локация не указана';
+        loc.textContent = ev.location || tr.noLoc;
 
         const desc = document.createElement('p');
         desc.className = 'card-desc';
-        desc.textContent = ev.short_description || 'Без описания';
+        desc.textContent = localizeDescription(ev.short_description) || tr.noDesc;
 
         const badges = document.createElement('div');
         badges.className = 'badges';
-        badges.append(statusBadge('Иван', ev.marks.ivan), statusBadge('Арина', ev.marks.arina));
+        badges.append(
+          statusBadge(tr.names.ivan, ev.marks.ivan || 'none'),
+          statusBadge(tr.names.arina, ev.marks.arina || 'none'),
+          statusBadge(tr.names.jan, ev.marks.jan || 'none'),
+        );
 
         const actions = document.createElement('div');
         actions.className = 'actions';
-        const currentMine = ev.marks[state.person];
+        const currentMine = ev.marks[state.person] || 'none';
 
         const defs = [
-          ['interested', '👀 Интересно', 'btn-interested'],
-          ['going', '✅ Приду', 'btn-going'],
-          ['skip', '✖ Не приду', 'btn-skip'],
-          ['none', '↺ Снять отметку', ''],
+          ['interested', tr.btns.interested, 'btn-interested'],
+          ['going', tr.btns.going, 'btn-going'],
+          ['skip', tr.btns.skip, 'btn-skip'],
+          ['none', tr.btns.none, ''],
         ];
         for (const [st, lbl, cls] of defs) {
           const btn = document.createElement('button');
@@ -764,7 +930,7 @@ HTML_PAGE = """<!DOCTYPE html>
           a.href = gcalHref;
           a.target = '_blank';
           a.rel = 'noopener noreferrer';
-          a.textContent = 'Google Календарь';
+          a.textContent = tr.gcalLink;
           links.append(a);
         }
         const srcHref = safeExternalUrl(ev.source_url);
@@ -773,7 +939,7 @@ HTML_PAGE = """<!DOCTYPE html>
           a2.href = srcHref;
           a2.target = '_blank';
           a2.rel = 'noopener noreferrer';
-          a2.textContent = 'Афиша';
+          a2.textContent = tr.srcLink;
           links.append(a2);
         }
         footer.append(links);
@@ -782,7 +948,7 @@ HTML_PAGE = """<!DOCTYPE html>
           const delBtn = document.createElement('button');
           delBtn.type = 'button';
           delBtn.className = 'btn-link-danger';
-          delBtn.textContent = 'Удалить';
+          delBtn.textContent = tr.delBtn;
           delBtn.addEventListener('click', () => askDelete(ev));
           footer.append(delBtn);
         }
@@ -792,22 +958,25 @@ HTML_PAGE = """<!DOCTYPE html>
       }
       refreshExportSummary();
       if (state.mode === 'static') {
-        setBanner(`Показано ${visible.length} событий (снимок афиши: ${state.generatedAt || 'актуален'}). Отметки сохраняются локально в браузере.`);
+        const dt = state.generatedAtIso
+          ? new Date(state.generatedAtIso).toLocaleString(tr.locale)
+          : '';
+        setBanner(tr.bannerStatic(visible.length, dt));
       } else {
-        setBanner(`Показано ${visible.length} из ${state.events.length} событий в kultur.`);
+        setBanner(tr.bannerLive(visible.length, state.events.length));
       }
     }
 
     async function loadEvents() {
-      setBanner('Загружаю события...');
+      setBanner(t('loading'));
       try {
         const resp = await fetch(`/api/events?days=${encodeURIComponent(daysEl.value)}`);
         if (resp.ok) {
           const data = await resp.json();
           state.mode = 'live';
-          pillEl.textContent = 'онлайн · Google Календарь';
           syncBtnEl.hidden = false;
           state.events = data.events || [];
+          applyTranslations();
           render();
           return;
         }
@@ -818,20 +987,20 @@ HTML_PAGE = """<!DOCTYPE html>
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         const data = await resp.json();
         state.mode = 'static';
-        pillEl.textContent = 'GitHub Pages';
         syncBtnEl.hidden = true;
-        state.generatedAt = data.generated_at ? new Date(data.generated_at).toLocaleString('ru-RU') : '';
+        state.generatedAtIso = data.generated_at || null;
         const localMarks = readLocalMarks();
         state.events = (data.events || []).map((ev) => ({
           ...ev,
-          marks: { ...ev.marks, ...(localMarks[ev.id] || {}) },
+          marks: { ivan: 'none', arina: 'none', jan: 'none', ...ev.marks, ...(localMarks[ev.id] || {}) },
         }));
         try {
           setDirty(localStorage.getItem(DIRTY_KEY) === '1', false);
         } catch {}
+        applyTranslations();
         render();
       } catch (err) {
-        setBanner(`Не удалось загрузить события: ${err.message || err}`);
+        setBanner(`Error: ${err.message || err}`);
       }
     }
 
@@ -848,7 +1017,7 @@ HTML_PAGE = """<!DOCTYPE html>
         return;
       }
 
-      setBanner('Сохраняю отметку в Google Календарь...');
+      setBanner(t('saving'));
       const resp = await fetch('/api/mark', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -856,7 +1025,7 @@ HTML_PAGE = """<!DOCTYPE html>
       });
       const data = await resp.json();
       if (!resp.ok) {
-        setBanner(`Ошибка сохранения: ${data.error || resp.status}`);
+        setBanner(`Error: ${data.error || resp.status}`);
         return;
       }
       const idx = state.events.findIndex((e) => e.id === eventId);
@@ -867,7 +1036,7 @@ HTML_PAGE = """<!DOCTYPE html>
 
     function askDelete(ev) {
       state.pendingDeleteId = ev.id;
-      document.getElementById('dialog-body').textContent = `«${ev.title}» будет удалено из календаря kultur.`;
+      document.getElementById('dialog-body').textContent = I18N[state.lang].delBody(ev.title);
       dialogEl.showModal();
     }
 
@@ -880,7 +1049,7 @@ HTML_PAGE = """<!DOCTYPE html>
       const id = state.pendingDeleteId;
       dialogEl.close();
       if (!id) return;
-      setBanner('Удаляю событие...');
+      setBanner(t('deleting'));
       const resp = await fetch('/api/delete', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -888,38 +1057,41 @@ HTML_PAGE = """<!DOCTYPE html>
       });
       if (!resp.ok) {
         const data = await resp.json();
-        setBanner(`Ошибка удаления: ${data.error || resp.status}`);
+        setBanner(`Error: ${data.error || resp.status}`);
         return;
       }
       state.events = state.events.filter((e) => e.id !== id);
       render();
     });
 
-    document.getElementById('who-ivan').addEventListener('click', () => {
-      state.person = 'ivan';
-      document.getElementById('who-ivan').setAttribute('aria-pressed', 'true');
-      document.getElementById('who-arina').setAttribute('aria-pressed', 'false');
-      render();
-    });
+    for (const person of ['ivan', 'arina', 'jan']) {
+      document.getElementById(`who-${person}`).addEventListener('click', () => {
+        state.person = person;
+        applyTranslations();
+        render();
+      });
+    }
 
-    document.getElementById('who-arina').addEventListener('click', () => {
-      state.person = 'arina';
-      document.getElementById('who-ivan').setAttribute('aria-pressed', 'false');
-      document.getElementById('who-arina').setAttribute('aria-pressed', 'true');
-      render();
-    });
+    for (const lang of ['ru', 'en']) {
+      document.getElementById(`lang-${lang}`).addEventListener('click', () => {
+        state.lang = lang;
+        try { localStorage.setItem(LANG_KEY, lang); } catch {}
+        applyTranslations();
+        render();
+      });
+    }
 
     document.getElementById('btn-refresh').addEventListener('click', loadEvents);
     syncBtnEl.addEventListener('click', async () => {
-      setBanner('Собираю новые анонсы с 5 площадок...');
+      setBanner(t('syncing'));
       const resp = await fetch('/api/sync', { method: 'POST' });
       const data = await resp.json();
       if (!resp.ok) {
-        setBanner(`Ошибка синхронизации: ${data.error || resp.status}`);
+        setBanner(`Error: ${data.error || resp.status}`);
         return;
       }
       await loadEvents();
-      setBanner(`Афиши обновлены: добавлено ${data.created}, пропущено ${data.skipped}.`);
+      setBanner(I18N[state.lang].bannerSync(data.created, data.skipped));
     });
 
     const copyTimers = new WeakMap();
@@ -929,7 +1101,7 @@ HTML_PAGE = """<!DOCTYPE html>
       clearTimeout(copyTimers.get(button));
       button.removeAttribute('data-copied');
       button.removeAttribute('data-failed');
-      let message = ok ? 'Скопировано' : 'Не удалось скопировать';
+      let message = ok ? t('copied') : t('copyFailed');
       if (message === lastCopyMsg) message += '\\u00A0';
       lastCopyMsg = message;
       tip.textContent = '';
@@ -977,6 +1149,7 @@ HTML_PAGE = """<!DOCTYPE html>
       else render();
     });
 
+    applyTranslations();
     loadEvents();
   </script>
 </body>
@@ -997,10 +1170,10 @@ def _short_description(description: str) -> str:
 
 def sanitize_public_text(text: str) -> str:
     """Scrub personal emails, phone numbers, and Zoom passcodes before public export."""
-    cleaned = re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", "[email в календаре]", text)
-    cleaned = re.sub(r"\b07\d{8}\b", "[номер в календаре]", cleaned)
-    cleaned = re.sub(r"(?i)(Пароль:\s*)\S+", r"\1[в календаре]", cleaned)
-    cleaned = re.sub(r"(\?pwd=)[^&\s|]+", r"\1[в календаре]", cleaned)
+    cleaned = re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", "[email in calendar]", text)
+    cleaned = re.sub(r"\b07\d{8}\b", "[phone in calendar]", cleaned)
+    cleaned = re.sub(r"(?i)((?:Пароль|Passcode):\s*)\S+", r"\1[in calendar]", cleaned)
+    cleaned = re.sub(r"(\?pwd=)[^&\s|]+", r"\1[in calendar]", cleaned)
     return cleaned
 
 
@@ -1037,7 +1210,7 @@ def _scraped_to_serialized(ev: ConcertEvent) -> dict[str, Any]:
         "id": f"scraped:{ev.url}",
         "summary": ev.title,
         "title": ev.title,
-        "marks": {"ivan": "none", "arina": "none"},
+        "marks": {"ivan": "none", "arina": "none", "jan": "none"},
         "color_id": "",
         "start": ev.start.astimezone(STOCKHOLM_TZ).isoformat(),
         "end": ev.end.astimezone(STOCKHOLM_TZ).isoformat(),
@@ -1164,7 +1337,7 @@ def make_handler(
                     event_id = str(body.get("event_id") or "").strip()
                     person = str(body.get("person") or "")
                     status = str(body.get("status") or "")
-                    if not event_id or person not in ("ivan", "arina") or status not in (
+                    if not event_id or person not in ("ivan", "arina", "jan") or status not in (
                         "none",
                         "interested",
                         "going",
