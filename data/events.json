@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:48:59.208192+01:00",
+  "generated_at": "2026-12-02T04:46:10.114141+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -19,44 +19,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjExMzBUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/where-has-ayt-been/",
-      "summary": "Where has AYT been?",
-      "title": "Where has AYT been?",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-01T16:30:00+01:00",
-      "end": "2026-12-01T23:00:00+01:00",
-      "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konst, Installation, Aniô | Boka in datumet: 1 december – Var har AYT? been? i Aniô, Hallen! Efter att ha samlat in röster och berättelser från hela staden flyttar vår tvilling | Source: https://kollektivetlivet.se/event/where-has-ayt-been/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konst, Installation, Aniô | Boka in datumet: 1 december – Var har AYT? been? i Aniô, Hallen! Efter att ha samlat in röster och berättelser från hela staden flyttar vår tvilling",
-      "source_url": "https://kollektivetlivet.se/event/where-has-ayt-been/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/goran-kajfes-subtopic-arkestra/",
-      "summary": "Goran Kajfeš Subtropic Arkestra",
-      "title": "Goran Kajfeš Subtropic Arkestra",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-01T19:00:00+01:00",
-      "end": "2026-12-01T23:00:00+01:00",
-      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Afrobeat, Elektronika, Jazz, Post-Rock, Soul | Price: 295 – 315 kr | Goran Kajfeš Subtropic Arkestra kommer till Kollektivet Livet den 1 december!Trumpetaren Goran Kajfeš bildar tillsammans med dom mest spä | Tickets: https://tickets.nortic.se/ticket/show/363312 | Source: https://kollektivetlivet.se/event/goran-kajfes-subtopic-arkestra/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Afrobeat, Elektronika, Jazz, Post-Rock, Soul | Price: 295 – 315 kr | Goran Kajfeš Subtropic Arkestra kommer till Kollektivet Livet den 1 december!Trumpetaren Goran Kajfeš bildar tillsammans med dom mest spä | Tickets: https://tickets.nortic.se/ticket/show/363312",
-      "source_url": "https://kollektivetlivet.se/event/goran-kajfes-subtopic-arkestra/",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "scraped:https://www.encoresundbyberg.se/events/jazzkvall-december-2026/",
@@ -326,8 +288,8 @@
     },
     {
       "id": "scraped:https://tickets.nortic.se/ticket/event/84061",
-      "summary": "«Служебный роман»",
-      "title": "«Служебный роман»",
+      "summary": "«Служебный роман» ВСЕ БИЛЕТЫ ПРОДАНЫ",
+      "title": "«Служебный роман» ВСЕ БИЛЕТЫ ПРОДАНЫ",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -361,6 +323,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjEyMDdUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/powerpoints-langburk/",
+      "summary": "PowerPoints & Långburk",
+      "title": "PowerPoints & Långburk",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2026-12-08T18:00:00+01:00",
+      "end": "2026-12-08T19:00:00+01:00",
+      "location": "Kollektivet Livet (Hallen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Barhäng, Föreläsningar | PowerPoints & Långburk i Hallen den 8 december! För dig som känner att det brukar va för lite öl på föreläsningar! Vill du lära dig något nyt | Source: https://kollektivetlivet.se/event/powerpoints-langburk/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Barhäng, Föreläsningar | PowerPoints & Långburk i Hallen den 8 december! För dig som känner att det brukar va för lite öl på föreläsningar! Vill du lära dig något nyt",
+      "source_url": "https://kollektivetlivet.se/event/powerpoints-langburk/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
@@ -697,7 +678,7 @@
       "color_id": "",
       "start": "2026-12-14T19:00:00+01:00",
       "end": "2026-12-14T23:00:00+01:00",
-      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
+      "location": "Kollektivet Livet (Stora Scen), Stockholm",
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Metal, Postrock, Progressive Metal, Sludge | Price: 395 – 445 kr | The Ocean + Hypno5e + Pothamus kommer till Kollektivet Livet den 14 december!Konserten arrangeras av FKP Scorpio & Kollektivet LivetDe flesta band hade | Tickets: https://tickets.nortic.se/ticket/show/349249 | Source: https://kollektivetlivet.se/event/the-ocean-hypno5e-pothamus/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Metal, Postrock, Progressive Metal, Sludge | Price: 395 – 445 kr | The Ocean + Hypno5e + Pothamus kommer till Kollektivet Livet den 14 december!Konserten arrangeras av FKP Scorpio & Kollektivet LivetDe flesta band hade | Tickets: https://tickets.nortic.se/ticket/show/349249",
       "source_url": "https://kollektivetlivet.se/event/the-ocean-hypno5e-pothamus/",
