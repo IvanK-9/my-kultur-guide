@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:46:10.114141+01:00",
+  "generated_at": "2026-12-03T09:26:05.593597+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -182,8 +182,8 @@
         "jan": "none"
       },
       "color_id": "",
-      "start": "2026-12-05T16:00:00+01:00",
-      "end": "2026-12-05T19:00:00+01:00",
+      "start": "2026-12-05T17:30:00+01:00",
+      "end": "2026-12-05T20:30:00+01:00",
       "location": "Kollektivet Livet (Stora Scen), Stockholm",
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Musikhjälpen, Doom, Metal | Price: Ordinarie 250 kr | Doomhjälpen på Kollektivet Livet den 5 december! En minifestival till förmån för Musikhjälpen. En kväll av tung musik för Musikhjälpen — fem ban | Tickets: https://doomhjalpen.se/#top | Source: https://kollektivetlivet.se/event/doomhjalpen/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Musikhjälpen, Doom, Metal | Price: Ordinarie 250 kr | Doomhjälpen på Kollektivet Livet den 5 december! En minifestival till förmån för Musikhjälpen. En kväll av tung musik för Musikhjälpen — fem ban | Tickets: https://doomhjalpen.se/#top",
@@ -334,7 +334,7 @@
         "jan": "none"
       },
       "color_id": "",
-      "start": "2026-12-08T18:00:00+01:00",
+      "start": "2026-12-08T16:00:00+01:00",
       "end": "2026-12-08T19:00:00+01:00",
       "location": "Kollektivet Livet (Hallen), Stockholm",
       "description": "Venue: Kollektivet Livet | Genre: Barhäng, Föreläsningar | PowerPoints & Långburk i Hallen den 8 december! För dig som känner att det brukar va för lite öl på föreläsningar! Vill du lära dig något nyt | Source: https://kollektivetlivet.se/event/powerpoints-langburk/",
@@ -716,9 +716,9 @@
       "color_id": "",
       "start": "2026-12-18T19:00:00+01:00",
       "end": "2026-12-19T01:00:00+01:00",
-      "location": "Kollektivet Livet (Kollektivet Livet), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Stora Scen, Death-Metal, Thrash, Metal | Price: Early Bird, Stora Scen 295 kr, Ordinarie, Stora Scen 345 kr | The Crown spelar en sista gång i Stockholm på Kollektivet Livet 18 december 2026 under NO TOMORROW – FAREWELL TOUR 2026 Efter 35 år av kreativitet och | Tickets: https://secure.tickster.com/u2u0ekp33xzfmfx | Source: https://kollektivetlivet.se/event/the-crown-no-tomorrow-farewell-stockholm/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Stora Scen, Death-Metal, Thrash, Metal | Price: Early Bird, Stora Scen 295 kr, Ordinarie, Stora Scen 345 kr | The Crown spelar en sista gång i Stockholm på Kollektivet Livet 18 december 2026 under NO TOMORROW – FAREWELL TOUR 2026 Efter 35 år av kreativitet och | Tickets: https://secure.tickster.com/u2u0ekp33xzfmfx",
+      "location": "Kollektivet Livet (Stora Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Death-Metal, Thrash, Metal | Price: Early Bird, Stora Scen 295 kr, Ordinarie, Stora Scen 345 kr | The Crown spelar en sista gång i Stockholm på Kollektivet Livet 18 december 2026 under NO TOMORROW – FAREWELL TOUR 2026 Support: Övervåld + Chaos Wie | Tickets: https://secure.tickster.com/u2u0ekp33xzfmfx | Source: https://kollektivetlivet.se/event/the-crown-no-tomorrow-farewell-stockholm/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Death-Metal, Thrash, Metal | Price: Early Bird, Stora Scen 295 kr, Ordinarie, Stora Scen 345 kr | The Crown spelar en sista gång i Stockholm på Kollektivet Livet 18 december 2026 under NO TOMORROW – FAREWELL TOUR 2026 Support: Övervåld + Chaos Wie | Tickets: https://secure.tickster.com/u2u0ekp33xzfmfx",
       "source_url": "https://kollektivetlivet.se/event/the-crown-no-tomorrow-farewell-stockholm/",
       "html_link": "",
       "recurring": false
