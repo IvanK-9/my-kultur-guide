@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:26:05.593597+01:00",
+  "generated_at": "2026-12-04T16:29:36.283447+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -19,44 +19,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjExMzBUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://www.encoresundbyberg.se/events/jazzkvall-december-2026/",
-      "summary": "Jazzkväll",
-      "title": "Jazzkväll",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-03T19:00:00+01:00",
-      "end": "2026-12-03T22:00:00+01:00",
-      "location": "Encore, Sundbyberg",
-      "description": "Venue: Encore | Tre band, tre sorters jazz – från fria jam till tjugo man storbandssväng. | Dörrar: 19:00 | På scen: 19:15 | Pris: 130 SEK | Tickets: https://secure.tickster.com/vbay3h5m4f0mcu7 | Source: https://www.encoresundbyberg.se/events/jazzkvall-december-2026/",
-      "short_description": "Venue: Encore | Tre band, tre sorters jazz – från fria jam till tjugo man storbandssväng. | Dörrar: 19:00 | På scen: 19:15 | Pris: 130 SEK | Tickets: https://secure.tickster.com/vbay3h5m4f0mcu7",
-      "source_url": "https://www.encoresundbyberg.se/events/jazzkvall-december-2026/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/the-guild/",
-      "summary": "The Guild",
-      "title": "The Guild",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-03T19:00:00+01:00",
-      "end": "2026-12-03T23:00:00+01:00",
-      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Folk, Folk Rock | Price: 250 – 270 kr | The Guild kommer till Kollektivet Livet den 3 december!The Guild återuppstår – släpper debutalbumet på vinyl 20 år senar | Tickets: https://tickets.nortic.se/ticket/show/360848 | Source: https://kollektivetlivet.se/event/the-guild/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Folk, Folk Rock | Price: 250 – 270 kr | The Guild kommer till Kollektivet Livet den 3 december!The Guild återuppstår – släpper debutalbumet på vinyl 20 år senar | Tickets: https://tickets.nortic.se/ticket/show/360848",
-      "source_url": "https://kollektivetlivet.se/event/the-guild/",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "scraped:https://www.encoresundbyberg.se/events/cirkus-prutz/",
@@ -698,8 +660,8 @@
       "start": "2026-12-17T18:30:00+01:00",
       "end": "2026-12-17T22:30:00+01:00",
       "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Indie Rock, Rock | Marshall Live From Kollektivet Livet | URAN GBG + CLUTTER + ÖSTERSJÖAR TOR 17 DEC. Torsdag den 17 december kommer Marshall Live Fr | Source: https://kollektivetlivet.se/event/marshall-from-kl-uran-gbg-clutter/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indie Rock, Rock | Marshall Live From Kollektivet Livet | URAN GBG + CLUTTER + ÖSTERSJÖAR TOR 17 DEC. Torsdag den 17 december kommer Marshall Live Fr",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Indie Rock, Rock | Marshall Live From Kollektivet Livet | URAN GBG + CLUTTER + ÖSTERSJÖAR TOR 17 DEC. Torsdag den 17 december kommer Marshall Live Fr | Tickets: https://tickets.nortic.se/ticket/show/368043 | Source: https://kollektivetlivet.se/event/marshall-from-kl-uran-gbg-clutter/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indie Rock, Rock | Marshall Live From Kollektivet Livet | URAN GBG + CLUTTER + ÖSTERSJÖAR TOR 17 DEC. Torsdag den 17 december kommer Marshall Live Fr | Tickets: https://tickets.nortic.se/ticket/show/368043",
       "source_url": "https://kollektivetlivet.se/event/marshall-from-kl-uran-gbg-clutter/",
       "html_link": "",
       "recurring": false
@@ -1078,8 +1040,8 @@
       "start": "2026-12-31T22:00:00+01:00",
       "end": "2027-01-01T02:00:00+01:00",
       "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 195 – 320 kr | Fira in det nya året med Stockholm EMO Club hos Kollektivet Livet! OBS! Det finns 2 biljettyper: Early Entry + Bubbel - kl 22.00-05.00Välkommen | Tickets: https://tickets.nortic.se/ticket/show/367611 | Source: https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 195 – 320 kr | Fira in det nya året med Stockholm EMO Club hos Kollektivet Livet! OBS! Det finns 2 biljettyper: Early Entry + Bubbel - kl 22.00-05.00Välkommen | Tickets: https://tickets.nortic.se/ticket/show/367611",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Emo, High 5ive, Pop-punk | Price: 195 – 320 kr | Fira in det nya året med Stockholm EMO Club hos Kollektivet Livet! OBS! Det finns 2 biljettyper: Early Entry + Bubbel - kl 22.00-05.00Välkommen | Tickets: https://tickets.nortic.se/ticket/show/367611 | Source: https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Emo, High 5ive, Pop-punk | Price: 195 – 320 kr | Fira in det nya året med Stockholm EMO Club hos Kollektivet Livet! OBS! Det finns 2 biljettyper: Early Entry + Bubbel - kl 22.00-05.00Välkommen | Tickets: https://tickets.nortic.se/ticket/show/367611",
       "source_url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
       "html_link": "",
       "recurring": false
@@ -1254,6 +1216,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNzAxMTFUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/arvid-nero/",
+      "summary": "Arvid Nero",
+      "title": "Arvid Nero",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-01-15T19:00:00+01:00",
+      "end": "2027-01-15T22:00:00+01:00",
+      "location": "Kollektivet Livet (Hallen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Pop, Singer-Songwriter | Arvid Nero kommer till Hallen den 15 januari! Vi är stolta att presentera att Arvid Nero kommer till Hallen för en exklusiv spelning. Konserten har fri e | Source: https://kollektivetlivet.se/event/arvid-nero/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Pop, Singer-Songwriter | Arvid Nero kommer till Hallen den 15 januari! Vi är stolta att presentera att Arvid Nero kommer till Hallen för en exklusiv spelning. Konserten har fri e",
+      "source_url": "https://kollektivetlivet.se/event/arvid-nero/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "rmtot2qlegf8ql1oeohtdiirks_20270116T170000Z",
@@ -1826,6 +1807,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://kollektivetlivet.se/event/mork-gluttony/",
+      "summary": "Mork + Gluttony",
+      "title": "Mork + Gluttony",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-02-09T19:00:00+01:00",
+      "end": "2027-02-09T23:00:00+01:00",
+      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Black Metal, Death Metal, Metal | Price: 250 – 300 kr | Mork + Gluttony kommer till Kollektivet Livet den 9 februari!MORKDen norska black metal-akten Mork grundades av Thomas Eriksen 2004, men det dröjde ti | Tickets: https://tickets.nortic.se/ticket/show/369900 | Source: https://kollektivetlivet.se/event/mork-gluttony/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Black Metal, Death Metal, Metal | Price: 250 – 300 kr | Mork + Gluttony kommer till Kollektivet Livet den 9 februari!MORKDen norska black metal-akten Mork grundades av Thomas Eriksen 2004, men det dröjde ti | Tickets: https://tickets.nortic.se/ticket/show/369900",
+      "source_url": "https://kollektivetlivet.se/event/mork-gluttony/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "scraped:https://kollektivetlivet.se/event/signs-of-the-swarm-ten56-oceans-ate-alaska-face-yourself/",
       "summary": "Signs Of The Swarm + TEN56 + Oceans Ate Alaska + Face Yourself",
       "title": "Signs Of The Swarm + TEN56 + Oceans Ate Alaska + Face Yourself",
@@ -1895,8 +1895,8 @@
       "start": "2027-02-12T19:00:00+01:00",
       "end": "2027-02-12T23:00:00+01:00",
       "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Jazz | Price: 450 – 470 kr | Magnus Carlson & The Moon Ray Quintet kommer till Kollektivet Livet 12 februari 2027! Publiken kan se fram emot allt från stämningsfullt lug | Tickets: https://tickets.nortic.se/ticket/show/360952 | Source: https://kollektivetlivet.se/event/magnus-carlson-the-moon-ray-quintet/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Jazz | Price: 450 – 470 kr | Magnus Carlson & The Moon Ray Quintet kommer till Kollektivet Livet 12 februari 2027! Publiken kan se fram emot allt från stämningsfullt lug | Tickets: https://tickets.nortic.se/ticket/show/360952",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Jazz, Soul | Price: 450 – 470 kr | Magnus Carlson & The Moon Ray Quintet kommer till Kollektivet Livet 12 februari 2027! Publiken kan se fram emot allt från stämningsfullt lug | Tickets: https://tickets.nortic.se/ticket/show/360952 | Source: https://kollektivetlivet.se/event/magnus-carlson-the-moon-ray-quintet/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Jazz, Soul | Price: 450 – 470 kr | Magnus Carlson & The Moon Ray Quintet kommer till Kollektivet Livet 12 februari 2027! Publiken kan se fram emot allt från stämningsfullt lug | Tickets: https://tickets.nortic.se/ticket/show/360952",
       "source_url": "https://kollektivetlivet.se/event/magnus-carlson-the-moon-ray-quintet/",
       "html_link": "",
       "recurring": false
@@ -2066,8 +2066,8 @@
       "start": "2027-02-17T19:00:00+01:00",
       "end": "2027-02-17T23:00:00+01:00",
       "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 270 – 320 kr | YONAKA kommer till Kollektivet Livet den 17 februari!Biljettsläpp fre 20 nov, kl 10:00 Med en explosiv mix av alternativ rock, pop, punk och hiphop sk | Tickets: https://tickets.nortic.se/ticket/show/366656 | Source: https://kollektivetlivet.se/event/yonaka-stockholm/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 270 – 320 kr | YONAKA kommer till Kollektivet Livet den 17 februari!Biljettsläpp fre 20 nov, kl 10:00 Med en explosiv mix av alternativ rock, pop, punk och hiphop sk | Tickets: https://tickets.nortic.se/ticket/show/366656",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Alt-Rock, Pop, Punk | Price: 270 – 320 kr | YONAKA kommer till Kollektivet Livet den 17 februari!Biljettsläpp fre 20 nov, kl 10:00 Med en explosiv mix av alternativ rock, pop, punk och hiphop sk | Tickets: https://tickets.nortic.se/ticket/show/366656 | Source: https://kollektivetlivet.se/event/yonaka-stockholm/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Alt-Rock, Pop, Punk | Price: 270 – 320 kr | YONAKA kommer till Kollektivet Livet den 17 februari!Biljettsläpp fre 20 nov, kl 10:00 Med en explosiv mix av alternativ rock, pop, punk och hiphop sk | Tickets: https://tickets.nortic.se/ticket/show/366656",
       "source_url": "https://kollektivetlivet.se/event/yonaka-stockholm/",
       "html_link": "",
       "recurring": false
@@ -2123,8 +2123,8 @@
       "start": "2027-02-20T19:30:00+01:00",
       "end": "2027-02-20T23:30:00+01:00",
       "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 230 – 280 kr | Koala Bar + Samantha kör en co-headline på Kollektivet Livet den 20 februari 2027! Den 20 februari möts två spännande musikalisk | Tickets: https://tickets.nortic.se/ticket/show/367219 | Source: https://kollektivetlivet.se/event/koala-bar-samantha/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 230 – 280 kr | Koala Bar + Samantha kör en co-headline på Kollektivet Livet den 20 februari 2027! Den 20 februari möts två spännande musikalisk | Tickets: https://tickets.nortic.se/ticket/show/367219",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Folk Indie, Indie, Indiepop | Price: 230 – 280 kr | Koala Bar + Samantha kör en co-headline på Kollektivet Livet den 20 februari 2027! Den 20 februari möts två spännande musikalisk | Tickets: https://tickets.nortic.se/ticket/show/367219 | Source: https://kollektivetlivet.se/event/koala-bar-samantha/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Folk Indie, Indie, Indiepop | Price: 230 – 280 kr | Koala Bar + Samantha kör en co-headline på Kollektivet Livet den 20 februari 2027! Den 20 februari möts två spännande musikalisk | Tickets: https://tickets.nortic.se/ticket/show/367219",
       "source_url": "https://kollektivetlivet.se/event/koala-bar-samantha/",
       "html_link": "",
       "recurring": false
@@ -2237,8 +2237,8 @@
       "start": "2027-02-24T18:30:00+01:00",
       "end": "2027-02-24T22:30:00+01:00",
       "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Funk, Soul | Price: 450 – 500 kr | Eric Gadd med band kommer till Kollektivet Livet den 24 februari!!!Eric Gadd debuterade med plattan Hello! 1987 och har släppt klassiker såsom B | Tickets: https://tickets.nortic.se/ticket/show/365325 | Source: https://kollektivetlivet.se/event/eric-gadd/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Funk, Soul | Price: 450 – 500 kr | Eric Gadd med band kommer till Kollektivet Livet den 24 februari!!!Eric Gadd debuterade med plattan Hello! 1987 och har släppt klassiker såsom B | Tickets: https://tickets.nortic.se/ticket/show/365325",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Funk, Jazz, Soul | Price: 450 – 500 kr | Eric Gadd med band kommer till Kollektivet Livet den 24 februari!!!Eric Gadd debuterade med plattan Hello! 1987 och har släppt klassiker såsom B | Tickets: https://tickets.nortic.se/ticket/show/365325 | Source: https://kollektivetlivet.se/event/eric-gadd/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Funk, Jazz, Soul | Price: 450 – 500 kr | Eric Gadd med band kommer till Kollektivet Livet den 24 februari!!!Eric Gadd debuterade med plattan Hello! 1987 och har släppt klassiker såsom B | Tickets: https://tickets.nortic.se/ticket/show/365325",
       "source_url": "https://kollektivetlivet.se/event/eric-gadd/",
       "html_link": "",
       "recurring": false
@@ -2584,6 +2584,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=OWhxMHNtdGhmZWJ0aDJ2NDJvamw3b3B0bG9fMjAyNzAzMDdUMTMwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/hexis-bleachdrinker-merit/",
+      "summary": "HEXIS + Bleachdrinker + Merit",
+      "title": "HEXIS + Bleachdrinker + Merit",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-03-07T19:00:00+01:00",
+      "end": "2027-03-07T23:00:00+01:00",
+      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Black Metal, Hardcore, Metal | Price: 220 – 270 kr | HEXIS + Bleachdrinker + Merit kommer till Kollektivet Livet den 7 mars!Åldersgräns: 18 år (13+ i målsman sällskap).____________ | Tickets: https://tickets.nortic.se/ticket/show/369826 | Source: https://kollektivetlivet.se/event/hexis-bleachdrinker-merit/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Black Metal, Hardcore, Metal | Price: 220 – 270 kr | HEXIS + Bleachdrinker + Merit kommer till Kollektivet Livet den 7 mars!Åldersgräns: 18 år (13+ i målsman sällskap).____________ | Tickets: https://tickets.nortic.se/ticket/show/369826",
+      "source_url": "https://kollektivetlivet.se/event/hexis-bleachdrinker-merit/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/morgan-wallen-tribute-uk-extrainsatt-datum/",
@@ -3385,8 +3404,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/the-meffs/",
-      "summary": "The Meffs",
-      "title": "The Meffs",
+      "summary": "The Meffs + Śmierć",
+      "title": "The Meffs + Śmierć",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -3396,8 +3415,8 @@
       "start": "2027-04-22T19:00:00+02:00",
       "end": "2027-04-22T23:00:00+02:00",
       "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Punk, Rock | Price: 250 – 300 kr | The Meffs kommer till Kollektivet Livet den 22 april! Brittiska punkduon The Meffs har på kort tid gjort sig ett namn med sin kompromisslösa pun | Tickets: https://tickets.nortic.se/ticket/show/364909 | Source: https://kollektivetlivet.se/event/the-meffs/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Punk, Rock | Price: 250 – 300 kr | The Meffs kommer till Kollektivet Livet den 22 april! Brittiska punkduon The Meffs har på kort tid gjort sig ett namn med sin kompromisslösa pun | Tickets: https://tickets.nortic.se/ticket/show/364909",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Punk, Rock | Price: 250 – 300 kr | The Meffs kommer till Kollektivet Livet den 22 april!Support: Śmierć Brittiska punkduon The Meffs har på kort tid gjort sig ett namn med sin kompro | Tickets: https://tickets.nortic.se/ticket/show/364909 | Source: https://kollektivetlivet.se/event/the-meffs/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Punk, Rock | Price: 250 – 300 kr | The Meffs kommer till Kollektivet Livet den 22 april!Support: Śmierć Brittiska punkduon The Meffs har på kort tid gjort sig ett namn med sin kompro | Tickets: https://tickets.nortic.se/ticket/show/364909",
       "source_url": "https://kollektivetlivet.se/event/the-meffs/",
       "html_link": "",
       "recurring": false
@@ -3966,8 +3985,8 @@
       "start": "2027-05-29T19:00:00+02:00",
       "end": "2027-05-29T23:00:00+02:00",
       "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 445 – 495 kr | Tyler Hilton is back in Europe in 2027! From playing Elvis in Walk the Line to his role as Chris Keller on One Tree Hill, Tyler Hilton has earned a cult fo | Tickets: https://tickets.nortic.se/ticket/show/364940 | Source: https://kollektivetlivet.se/event/tyler-hilton/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 445 – 495 kr | Tyler Hilton is back in Europe in 2027! From playing Elvis in Walk the Line to his role as Chris Keller on One Tree Hill, Tyler Hilton has earned a cult fo | Tickets: https://tickets.nortic.se/ticket/show/364940",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Singer-Songwriter | Price: 445 – 495 kr | Tyler Hilton is back in Europe in 2027! From playing Elvis in Walk the Line to his role as Chris Keller on One Tree Hill, Tyler Hilton has earned a cult fo | Tickets: https://tickets.nortic.se/ticket/show/364940 | Source: https://kollektivetlivet.se/event/tyler-hilton/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Singer-Songwriter | Price: 445 – 495 kr | Tyler Hilton is back in Europe in 2027! From playing Elvis in Walk the Line to his role as Chris Keller on One Tree Hill, Tyler Hilton has earned a cult fo | Tickets: https://tickets.nortic.se/ticket/show/364940",
       "source_url": "https://kollektivetlivet.se/event/tyler-hilton/",
       "html_link": "",
       "recurring": false
