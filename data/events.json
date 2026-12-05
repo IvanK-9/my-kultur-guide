@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:29:36.283447+01:00",
+  "generated_at": "2026-12-05T16:59:41.740778+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -21,44 +21,6 @@
       "recurring": true
     },
     {
-      "id": "scraped:https://www.encoresundbyberg.se/events/cirkus-prutz/",
-      "summary": "Cirkus Prütz",
-      "title": "Cirkus Prütz",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-04T19:00:00+01:00",
-      "end": "2026-12-04T22:00:00+01:00",
-      "location": "Encore, Sundbyberg",
-      "description": "Venue: Encore | Svängig bluesboogie med sydstatsinfluenser - nu med The Bang Bang Bangs som förband. | Förband: The Bang Bang Bangs | Dörrar: 19:00 | På scen: 20:00 | Pris: 175 SEK | Tickets: https://secure.tickster.com/sv/zy2z4a04404jehg/products | Source: https://www.encoresundbyberg.se/events/cirkus-prutz/",
-      "short_description": "Venue: Encore | Svängig bluesboogie med sydstatsinfluenser - nu med The Bang Bang Bangs som förband. | Förband: The Bang Bang Bangs | Dörrar: 19:00 | På scen: 20:00 | Pris: 175 SEK | Tickets: https://secure.tickster.com/sv/zy2z4a04404jehg/products",
-      "source_url": "https://www.encoresundbyberg.se/events/cirkus-prutz/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/kvall-hoglund-2/",
-      "summary": "Kväll Höglund | Jenny Almsenius",
-      "title": "Kväll Höglund | Jenny Almsenius",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-04T19:00:00+01:00",
-      "end": "2026-12-04T23:00:00+01:00",
-      "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Progg, Svenskt, Visa | Price: 160 – 180 kr | Kväll Höglund gästas av Jenny Almsenius på Kollektivet Livet den 4 december! Jenny Almsenius Sångerskan, låtskriversk | Tickets: https://tickets.nortic.se/ticket/show/360074 | Source: https://kollektivetlivet.se/event/kvall-hoglund-2/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Progg, Svenskt, Visa | Price: 160 – 180 kr | Kväll Höglund gästas av Jenny Almsenius på Kollektivet Livet den 4 december! Jenny Almsenius Sångerskan, låtskriversk | Tickets: https://tickets.nortic.se/ticket/show/360074",
-      "source_url": "https://kollektivetlivet.se/event/kvall-hoglund-2/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
       "id": "oth3s7j2ikhndh4eamc9988bf0",
       "summary": "Test Event Check",
       "title": "Test Event Check",
@@ -75,63 +37,6 @@
       "short_description": "",
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=b3RoM3M3ajJpa2huZGg0ZWFtYzk5ODhiZjAgYzIyZDUwZjYzMDE4YWUwMWViOTk1ZGM0OGFlZGJkY2FmZTFkMTc5M2FkMDQ5ODJiODk1ZDNiMzA1NDAzMzRmZEBn",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/buddha-boys-skandalites/",
-      "summary": "Buddha Boys + Skandalites",
-      "title": "Buddha Boys + Skandalites",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-04T19:30:00+01:00",
-      "end": "2026-12-04T23:30:00+01:00",
-      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Reggae, Rock, Ska | Price: 220 – 270 kr | Buddha Boys + Skandalites kommer till Kollektivet Livet den 4 december! Buddha BoysMed vild energi och en blandning av ska, rock, reggae och världsmus | Tickets: https://tickets.nortic.se/ticket/show/364037 | Source: https://kollektivetlivet.se/event/buddha-boys-skandalites/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Reggae, Rock, Ska | Price: 220 – 270 kr | Buddha Boys + Skandalites kommer till Kollektivet Livet den 4 december! Buddha BoysMed vild energi och en blandning av ska, rock, reggae och världsmus | Tickets: https://tickets.nortic.se/ticket/show/364037",
-      "source_url": "https://kollektivetlivet.se/event/buddha-boys-skandalites/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://www.nortic.se/ticket/event/77170",
-      "summary": "Orobas + Atomic Spitfire + Mutated Infection",
-      "title": "Orobas + Atomic Spitfire + Mutated Infection",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-04T20:15:00+01:00",
-      "end": "2026-12-04T23:59:00+01:00",
-      "location": "Klubb Fredagsmangel, Jakobsberg",
-      "description": "Venue: Klubb Fredagsmangel | Orobas (BD/DK) Blackened Death Metal, 22:30 | Atomic Spitfire (SWE) Death n´ Roll, 21:15 | Mutated Infection (SWE) Prog. Blackened Death Metal, 20:15 | Source: https://www.nortic.se/ticket/event/77170",
-      "short_description": "Venue: Klubb Fredagsmangel | Orobas (BD/DK) Blackened Death Metal, 22:30 | Atomic Spitfire (SWE) Death n´ Roll, 21:15 | Mutated Infection (SWE) Prog. Blackened Death Metal, 20:15",
-      "source_url": "https://www.nortic.se/ticket/event/77170",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-13/",
-      "summary": "Klubb i Slottet",
-      "title": "Klubb i Slottet",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-04T22:00:00+01:00",
-      "end": "2026-12-05T03:00:00+01:00",
-      "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h | Source: https://kollektivetlivet.se/event/klubb-i-slottet-13/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h",
-      "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-13/",
-      "html_link": "",
       "recurring": false
     },
     {
@@ -250,8 +155,8 @@
     },
     {
       "id": "scraped:https://tickets.nortic.se/ticket/event/84061",
-      "summary": "«Служебный роман» ВСЕ БИЛЕТЫ ПРОДАНЫ",
-      "title": "«Служебный роман» ВСЕ БИЛЕТЫ ПРОДАНЫ",
+      "summary": "«Служебный роман»  PIPERSGATAN 4",
+      "title": "«Служебный роман»  PIPERSGATAN 4",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -4009,6 +3914,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=czdyc2NkY2VwaHE4OGlvZGx1anJlYmE2dDhfMjAyNzA1MjlUMTgwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/love-with-johnny-echols/",
+      "summary": "Love with Johnny Echols",
+      "title": "Love with Johnny Echols",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-06-03T18:30:00+02:00",
+      "end": "2027-06-03T22:30:00+02:00",
+      "location": "Kollektivet Livet (Stora scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Psykedelisk rock | Price: 595 – 615 kr | Johnny Echols tar Forever Changes på Sverigesväng och kommer till Kollektivet Livet den 3 juni!Här finns allt en riktig konsert behöve | Tickets: https://tickets.nortic.se/ticket/show/360114 | Source: https://kollektivetlivet.se/event/love-with-johnny-echols/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Psykedelisk rock | Price: 595 – 615 kr | Johnny Echols tar Forever Changes på Sverigesväng och kommer till Kollektivet Livet den 3 juni!Här finns allt en riktig konsert behöve | Tickets: https://tickets.nortic.se/ticket/show/360114",
+      "source_url": "https://kollektivetlivet.se/event/love-with-johnny-echols/",
+      "html_link": "",
+      "recurring": false
     }
   ]
 }
