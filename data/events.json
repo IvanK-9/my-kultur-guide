@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:59:41.740778+01:00",
+  "generated_at": "2026-12-06T17:01:06.508777+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -40,63 +40,6 @@
       "recurring": false
     },
     {
-      "id": "scraped:https://kollektivetlivet.se/event/doomhjalpen/",
-      "summary": "Doomhjälpen",
-      "title": "Doomhjälpen",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-05T17:30:00+01:00",
-      "end": "2026-12-05T20:30:00+01:00",
-      "location": "Kollektivet Livet (Stora Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Musikhjälpen, Doom, Metal | Price: Ordinarie 250 kr | Doomhjälpen på Kollektivet Livet den 5 december! En minifestival till förmån för Musikhjälpen. En kväll av tung musik för Musikhjälpen — fem ban | Tickets: https://doomhjalpen.se/#top | Source: https://kollektivetlivet.se/event/doomhjalpen/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Musikhjälpen, Doom, Metal | Price: Ordinarie 250 kr | Doomhjälpen på Kollektivet Livet den 5 december! En minifestival till förmån för Musikhjälpen. En kväll av tung musik för Musikhjälpen — fem ban | Tickets: https://doomhjalpen.se/#top",
-      "source_url": "https://kollektivetlivet.se/event/doomhjalpen/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://www.encoresundbyberg.se/events/sister/",
-      "summary": "Sister",
-      "title": "Sister",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-05T19:00:00+01:00",
-      "end": "2026-12-05T22:00:00+01:00",
-      "location": "Encore, Sundbyberg",
-      "description": "Venue: Encore | Sister firar 20 år och avslutar Sverigeturnén med låtar från samtliga plattor. | Dörrar: 19:00 | På scen: 20:00 | Pris: 195 SEK | Tickets: https://secure.tickster.com/vkn2b8ddlw7ntvk | Source: https://www.encoresundbyberg.se/events/sister/",
-      "short_description": "Venue: Encore | Sister firar 20 år och avslutar Sverigeturnén med låtar från samtliga plattor. | Dörrar: 19:00 | På scen: 20:00 | Pris: 195 SEK | Tickets: https://secure.tickster.com/vkn2b8ddlw7ntvk",
-      "source_url": "https://www.encoresundbyberg.se/events/sister/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://tickets.nortic.se/ticket/event/87432",
-      "summary": "СТРАНА ПРИЛИВОВ. Рождественская новелла 16+",
-      "title": "СТРАНА ПРИЛИВОВ. Рождественская новелла 16+",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-05T20:00:00+01:00",
-      "end": "2026-12-05T21:10:00+01:00",
-      "location": "Scenen, Rådhuset (Gárbo teater)",
-      "description": "Venue: Gárbo teater (Nortic 2801) | Theatre in Russian (Gárbo teater): Рождественская притча для взрослых 16+ | Source: https://tickets.nortic.se/ticket/event/87432",
-      "short_description": "Venue: Gárbo teater (Nortic 2801) | Theatre in Russian (Gárbo teater): Рождественская притча для взрослых 16+",
-      "source_url": "https://tickets.nortic.se/ticket/event/87432",
-      "html_link": "",
-      "recurring": false
-    },
-    {
       "id": "s7rscdcephq88iodlujreba6t8_20261205T190000Z",
       "summary": "Hanuman Chalisa & Havan (Zoom)",
       "title": "Hanuman Chalisa & Havan (Zoom)",
@@ -114,25 +57,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=czdyc2NkY2VwaHE4OGlvZGx1anJlYmE2dDhfMjAyNjEyMDVUMTkwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-14/",
-      "summary": "Klubb i Slottet",
-      "title": "Klubb i Slottet",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-05T22:00:00+01:00",
-      "end": "2026-12-06T03:00:00+01:00",
-      "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h | Source: https://kollektivetlivet.se/event/klubb-i-slottet-14/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h",
-      "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-14/",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "9hq0smthfebth2v42ojl7optlo_20261206T130000Z",
@@ -3931,6 +3855,25 @@
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Psykedelisk rock | Price: 595 – 615 kr | Johnny Echols tar Forever Changes på Sverigesväng och kommer till Kollektivet Livet den 3 juni!Här finns allt en riktig konsert behöve | Tickets: https://tickets.nortic.se/ticket/show/360114 | Source: https://kollektivetlivet.se/event/love-with-johnny-echols/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Psykedelisk rock | Price: 595 – 615 kr | Johnny Echols tar Forever Changes på Sverigesväng och kommer till Kollektivet Livet den 3 juni!Här finns allt en riktig konsert behöve | Tickets: https://tickets.nortic.se/ticket/show/360114",
       "source_url": "https://kollektivetlivet.se/event/love-with-johnny-echols/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/lust-for-youth/",
+      "summary": "Lust For Youth",
+      "title": "Lust For Youth",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-06-04T19:30:00+02:00",
+      "end": "2027-06-04T23:30:00+02:00",
+      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Elektroniskt, synth, synthpop | Price: 220 – 270 kr | LUST FOR YOUTH KOMMER TILL KOLLEKTIVET LIVET DEN 4 JUNI 2027! Dansk-svenska Lust For Youth har sedan starten utvecklat ett alldeles eget uttryck inom elekt | Tickets: https://tickets.nortic.se/ticket/show/366823 | Source: https://kollektivetlivet.se/event/lust-for-youth/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Elektroniskt, synth, synthpop | Price: 220 – 270 kr | LUST FOR YOUTH KOMMER TILL KOLLEKTIVET LIVET DEN 4 JUNI 2027! Dansk-svenska Lust For Youth har sedan starten utvecklat ett alldeles eget uttryck inom elekt | Tickets: https://tickets.nortic.se/ticket/show/366823",
+      "source_url": "https://kollektivetlivet.se/event/lust-for-youth/",
       "html_link": "",
       "recurring": false
     }
