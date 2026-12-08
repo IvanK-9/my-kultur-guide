@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:20:46.334486+01:00",
+  "generated_at": "2026-12-08T20:11:35.549569+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -97,21 +97,21 @@
       "recurring": true
     },
     {
-      "id": "scraped:https://kollektivetlivet.se/event/powerpoints-langburk/",
-      "summary": "PowerPoints & Långburk",
-      "title": "PowerPoints & Långburk",
+      "id": "scraped:https://www.encoresundbyberg.se/events/hardrockskoren/",
+      "summary": "Hårdrockskören",
+      "title": "Hårdrockskören",
       "marks": {
         "ivan": "none",
         "arina": "none",
         "jan": "none"
       },
       "color_id": "",
-      "start": "2026-12-08T16:00:00+01:00",
-      "end": "2026-12-08T19:00:00+01:00",
-      "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Barhäng, Föreläsningar | PowerPoints & Långburk i Hallen den 8 december! För dig som känner att det brukar va för lite öl på föreläsningar! Vill du lära dig något nyt | Source: https://kollektivetlivet.se/event/powerpoints-langburk/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Barhäng, Föreläsningar | PowerPoints & Långburk i Hallen den 8 december! För dig som känner att det brukar va för lite öl på föreläsningar! Vill du lära dig något nyt",
-      "source_url": "https://kollektivetlivet.se/event/powerpoints-langburk/",
+      "start": "2026-12-08T18:30:00+01:00",
+      "end": "2026-12-08T21:30:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Hårdrockskören leder publiken i allsång – hårdrock i körformat på Encores scen. | Dörrar: 18:30 | På scen: 19:00 | Pris: 50 SEK | Tickets: https://www.tickster.com/se/sv/events/8ptcntbf8v7t7xp | Source: https://www.encoresundbyberg.se/events/hardrockskoren/",
+      "short_description": "Venue: Encore | Hårdrockskören leder publiken i allsång – hårdrock i körformat på Encores scen. | Dörrar: 18:30 | På scen: 19:00 | Pris: 50 SEK | Tickets: https://www.tickster.com/se/sv/events/8ptcntbf8v7t7xp",
+      "source_url": "https://www.encoresundbyberg.se/events/hardrockskoren/",
       "html_link": "",
       "recurring": false
     },
@@ -128,8 +128,8 @@
       "start": "2026-12-08T18:30:00+01:00",
       "end": "2026-12-08T22:30:00+01:00",
       "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Death Metal, Deathcore, Metal | Price: 350 – 400 kr | Mental Cruelty kommer till Kollektivet Livet den 8 december!!!Konserten arrangeras av FKP Scorpio & Kollektivet LivetSupport: Ov Sulfur + Extermination | Tickets: https://tickets.nortic.se/ticket/show/345051 | Source: https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Death Metal, Deathcore, Metal | Price: 350 – 400 kr | Mental Cruelty kommer till Kollektivet Livet den 8 december!!!Konserten arrangeras av FKP Scorpio & Kollektivet LivetSupport: Ov Sulfur + Extermination | Tickets: https://tickets.nortic.se/ticket/show/345051",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Death Metal, Deathcore, Metal | Price: 350 – 400 kr | Mental Cruelty kommer till Kollektivet Livet den 8 december!!!Konserten arrangeras av FKP Scorpio & Kollektivet LivetSupport: Ov Sulfur + Extermination | Source: https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Death Metal, Deathcore, Metal | Price: 350 – 400 kr | Mental Cruelty kommer till Kollektivet Livet den 8 december!!!Konserten arrangeras av FKP Scorpio & Kollektivet LivetSupport: Ov Sulfur + Extermination",
       "source_url": "https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
       "html_link": "",
       "recurring": false
@@ -169,6 +169,25 @@
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Progg, Rock | Price: 295 – 315 kr | Året Var kommer till Kollektivet Livet den 10 december!!! EXTRAINSATT DATUMDen 4 september, en vecka före riksdagsvalet, släpper proggbande | Tickets: https://tickets.nortic.se/ticket/show/363144 | Source: https://kollektivetlivet.se/event/aret-var-extrainsatt-datum-aret-var/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Progg, Rock | Price: 295 – 315 kr | Året Var kommer till Kollektivet Livet den 10 december!!! EXTRAINSATT DATUMDen 4 september, en vecka före riksdagsvalet, släpper proggbande | Tickets: https://tickets.nortic.se/ticket/show/363144",
       "source_url": "https://kollektivetlivet.se/event/aret-var-extrainsatt-datum-aret-var/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/the-nomads/",
+      "summary": "The Nomads",
+      "title": "The Nomads",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2026-12-11T18:00:00+01:00",
+      "end": "2026-12-11T21:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Slutsålt! Missade du fredagen? Extrakonsert lördag 12 december med samma två band. | Förband: Strindbergs | Dörrar: 18:00 | På scen: 20:00 | Pris: 295 SEK | Tickets: https://secure.tickster.com/vjt9epptgjndkaw | Source: https://www.encoresundbyberg.se/events/the-nomads/",
+      "short_description": "Venue: Encore | Slutsålt! Missade du fredagen? Extrakonsert lördag 12 december med samma två band. | Förband: Strindbergs | Dörrar: 18:00 | På scen: 20:00 | Pris: 295 SEK | Tickets: https://secure.tickster.com/vjt9epptgjndkaw",
+      "source_url": "https://www.encoresundbyberg.se/events/the-nomads/",
       "html_link": "",
       "recurring": false
     },
@@ -245,6 +264,25 @@
       "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h | Source: https://kollektivetlivet.se/event/klubb-i-slottet-15/",
       "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h",
       "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-15/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/strindbergs-extrakonsert/",
+      "summary": "Strindbergs (Extrakonsert)",
+      "title": "Strindbergs (Extrakonsert)",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2026-12-12T18:00:00+01:00",
+      "end": "2026-12-12T21:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Extra datum! Strindbergs och The Nomads igen, eftersom första kvällen sålde slut. | Förband: The Nomads | Dörrar: 18:00 | På scen: 20:00 | Pris: 295 SEK | Tickets: https://secure.tickster.com/j279kljpm2fx3j4 | Source: https://www.encoresundbyberg.se/events/strindbergs-extrakonsert/",
+      "short_description": "Venue: Encore | Extra datum! Strindbergs och The Nomads igen, eftersom första kvällen sålde slut. | Förband: The Nomads | Dörrar: 18:00 | På scen: 20:00 | Pris: 295 SEK | Tickets: https://secure.tickster.com/j279kljpm2fx3j4",
+      "source_url": "https://www.encoresundbyberg.se/events/strindbergs-extrakonsert/",
       "html_link": "",
       "recurring": false
     },
@@ -496,6 +534,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://www.encoresundbyberg.se/events/trench-dogs-toxic-rose/",
+      "summary": "Trench Dogs & Toxic Rose",
+      "title": "Trench Dogs & Toxic Rose",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2026-12-19T19:00:00+01:00",
+      "end": "2026-12-19T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Glamrock och sleaze möter melodisk hårdrock när Trench Dogs och Toxic Rose gör ösig julbaluns. | Dörrar: 19:00 | På scen: 20:00 | Pris: 195 SEK | Tickets: https://www.tickster.com/se/sv/events/h08vp4zcnbkvr2b/2026-12-19/trench-dogs-toxic-rose | Source: https://www.encoresundbyberg.se/events/trench-dogs-toxic-rose/",
+      "short_description": "Venue: Encore | Glamrock och sleaze möter melodisk hårdrock när Trench Dogs och Toxic Rose gör ösig julbaluns. | Dörrar: 19:00 | På scen: 20:00 | Pris: 195 SEK | Tickets: https://www.tickster.com/se/sv/events/h08vp4zcnbkvr2b/2026-12-19/trench-dogs-toxic-rose",
+      "source_url": "https://www.encoresundbyberg.se/events/trench-dogs-toxic-rose/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "scraped:https://kollektivetlivet.se/event/emo-x-mas/",
       "summary": "EMO X-mas",
       "title": "EMO X-mas",
@@ -743,6 +800,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://www.encoresundbyberg.se/events/hot-records-skivmassa-december-2026/",
+      "summary": "Hot Records Skivmässa",
+      "title": "Hot Records Skivmässa",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2026-12-27T15:00:00+01:00",
+      "end": "2026-12-27T18:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Mellandagarnas skivfynd på Encore, med gratis inträde, öppen bar och Station 56 live kl. 18.00. | Dörrar: 15:00 | På scen: 15:00 | Source: https://www.encoresundbyberg.se/events/hot-records-skivmassa-december-2026/",
+      "short_description": "Venue: Encore | Mellandagarnas skivfynd på Encore, med gratis inträde, öppen bar och Station 56 live kl. 18.00. | Dörrar: 15:00 | På scen: 15:00",
+      "source_url": "https://www.encoresundbyberg.se/events/hot-records-skivmassa-december-2026/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261228T170000Z",
       "summary": "Shiva Puja / Abhishekham (Shiva Temple)",
       "title": "Shiva Puja / Abhishekham (Shiva Temple)",
@@ -874,6 +950,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=cm10b3QycWxlZ2Y4cWwxb2VvaHRkaWlya3NfMjAyNzAxMDlUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/backlash-50-ar-av-punk/",
+      "summary": "Backlash – 50 år av punk",
+      "title": "Backlash – 50 år av punk",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-01-09T19:00:00+01:00",
+      "end": "2027-01-09T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Punken fyller 50 – Backlash firar med en helkväll av The Clash odödliga låtar. | Dörrar: 19:00 | På scen: 20:00 | Pris: 150 SEK | Tickets: https://secure.tickster.com/zxdjeddktz14pl1 | Source: https://www.encoresundbyberg.se/events/backlash-50-ar-av-punk/",
+      "short_description": "Venue: Encore | Punken fyller 50 – Backlash firar med en helkväll av The Clash odödliga låtar. | Dörrar: 19:00 | På scen: 20:00 | Pris: 150 SEK | Tickets: https://secure.tickster.com/zxdjeddktz14pl1",
+      "source_url": "https://www.encoresundbyberg.se/events/backlash-50-ar-av-punk/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "s7rscdcephq88iodlujreba6t8_20270109T190000Z",
@@ -1047,6 +1142,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://www.encoresundbyberg.se/events/weapon-strength-and-honour/",
+      "summary": "Weapon",
+      "title": "Weapon",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-01-22T19:00:00+01:00",
+      "end": "2027-01-22T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | NWOBHM-veteranerna Weapon firar sjätte albumet \"Strength & Honour\", med Severed In Vain som förband. | Förband: Severed In Vain | Dörrar: 19:00 | På scen: 20:00 | Pris: 150 SEK | Tickets: https://secure.tickster.com/d7rgtehynd0plwv | Source: https://www.encoresundbyberg.se/events/weapon-strength-and-honour/",
+      "short_description": "Venue: Encore | NWOBHM-veteranerna Weapon firar sjätte albumet \"Strength & Honour\", med Severed In Vain som förband. | Förband: Severed In Vain | Dörrar: 19:00 | På scen: 20:00 | Pris: 150 SEK | Tickets: https://secure.tickster.com/d7rgtehynd0plwv",
+      "source_url": "https://www.encoresundbyberg.se/events/weapon-strength-and-honour/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "rmtot2qlegf8ql1oeohtdiirks_20270123T170000Z",
       "summary": "Puja & Bhagavad Gita Study (Shiva Temple)",
       "title": "Puja & Bhagavad Gita Study (Shiva Temple)",
@@ -1173,9 +1287,28 @@
       "start": "2027-01-28T18:30:00+01:00",
       "end": "2027-01-28T22:30:00+01:00",
       "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Progressiv Rock, Rock | Price: 250 – 300 kr | Paatos + Gösta Berlings Saga kommer till Kollektivet Livet den 28 januari! Åldersgräns: 18 år (13+ i målsman sällskap | Tickets: https://tickets.nortic.se/ticket/show/364163 | Source: https://kollektivetlivet.se/event/paatos-gosta-berlings-saga/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Progressiv Rock, Rock | Price: 250 – 300 kr | Paatos + Gösta Berlings Saga kommer till Kollektivet Livet den 28 januari! Åldersgräns: 18 år (13+ i målsman sällskap | Tickets: https://tickets.nortic.se/ticket/show/364163",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Progressiv Rock, Psych, Rock | Price: 250 – 300 kr | Paatos + Gösta Berlings Saga kommer till Kollektivet Livet den 28 januari! En Co-headline vi länge väntat på med två av de | Tickets: https://tickets.nortic.se/ticket/show/364163 | Source: https://kollektivetlivet.se/event/paatos-gosta-berlings-saga/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Progressiv Rock, Psych, Rock | Price: 250 – 300 kr | Paatos + Gösta Berlings Saga kommer till Kollektivet Livet den 28 januari! En Co-headline vi länge väntat på med två av de | Tickets: https://tickets.nortic.se/ticket/show/364163",
       "source_url": "https://kollektivetlivet.se/event/paatos-gosta-berlings-saga/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/kottgrottorna-29-januari-2027/",
+      "summary": "Totalgalet med Köttgrottorna",
+      "title": "Totalgalet med Köttgrottorna",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-01-29T19:00:00+01:00",
+      "end": "2027-01-29T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Köttgrottorna drar igång en totalgalen tvådagarsfest med Krigsstigen och Sugar Rats som förband. | Förband: Krigsstigen & Sugar Rats | Dörrar: 19:00 | På scen: 20:00 | Pris: 220 SEK | Tickets: https://secure.tickster.com/25cydd7ufbn7hm6 | Source: https://www.encoresundbyberg.se/events/kottgrottorna-29-januari-2027/",
+      "short_description": "Venue: Encore | Köttgrottorna drar igång en totalgalen tvådagarsfest med Krigsstigen och Sugar Rats som förband. | Förband: Krigsstigen & Sugar Rats | Dörrar: 19:00 | På scen: 20:00 | Pris: 220 SEK | Tickets: https://secure.tickster.com/25cydd7ufbn7hm6",
+      "source_url": "https://www.encoresundbyberg.se/events/kottgrottorna-29-januari-2027/",
       "html_link": "",
       "recurring": false
     },
@@ -1216,6 +1349,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=cm10b3QycWxlZ2Y4cWwxb2VvaHRkaWlya3NfMjAyNzAxMzBUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/incest-brothers/",
+      "summary": "Totalgalet – Incest Brothers 50-årsjubileum",
+      "title": "Totalgalet – Incest Brothers 50-årsjubileum",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-01-30T19:00:00+01:00",
+      "end": "2027-01-30T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Incest Brothers firar 50 år med Fiendens Musik och Hasse Edström och Underjorden. | Förband: Fiendens Musik & Hasse Edström och Underjorden | Dörrar: 19:00 | På scen: 20:00 | Pris: 220 SEK | Tickets: https://secure.tickster.com/fdxvu3znh0j6ydw | Source: https://www.encoresundbyberg.se/events/incest-brothers/",
+      "short_description": "Venue: Encore | Incest Brothers firar 50 år med Fiendens Musik och Hasse Edström och Underjorden. | Förband: Fiendens Musik & Hasse Edström och Underjorden | Dörrar: 19:00 | På scen: 20:00 | Pris: 220 SEK | Tickets: https://secure.tickster.com/fdxvu3znh0j6ydw",
+      "source_url": "https://www.encoresundbyberg.se/events/incest-brothers/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/chaos-fest-iv-tyrann-century-mutation/",
@@ -1294,6 +1446,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://www.encoresundbyberg.se/events/seventh-dimension-liminal-release-party/",
+      "summary": "Seventh Dimension",
+      "title": "Seventh Dimension",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-02-05T19:00:00+01:00",
+      "end": "2027-02-05T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Prog metal-fest när Seventh Dimension släpper nya albumet LIMINAL med två nederländska gästband. | Förband: Regressive Hypnosis, Incidense | Dörrar: 19:00 | På scen: 20:00 | Pris: 225 SEK | Tickets: https://secure.tickster.com/t5e9c02tf8wvz4c | Source: https://www.encoresundbyberg.se/events/seventh-dimension-liminal-release-party/",
+      "short_description": "Venue: Encore | Prog metal-fest när Seventh Dimension släpper nya albumet LIMINAL med två nederländska gästband. | Förband: Regressive Hypnosis, Incidense | Dörrar: 19:00 | På scen: 20:00 | Pris: 225 SEK | Tickets: https://secure.tickster.com/t5e9c02tf8wvz4c",
+      "source_url": "https://www.encoresundbyberg.se/events/seventh-dimension-liminal-release-party/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "scraped:https://kollektivetlivet.se/event/taake-svartkonst/",
       "summary": "Taake + Svartkonst",
       "title": "Taake + Svartkonst",
@@ -1330,6 +1501,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=cm10b3QycWxlZ2Y4cWwxb2VvaHRkaWlya3NfMjAyNzAyMDZUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/mefisto-bloodofjupiter/",
+      "summary": "Mefisto",
+      "title": "Mefisto",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-02-06T19:00:00+01:00",
+      "end": "2027-02-06T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Svenska death metal-pionjärer möter kompromisslös doomig death metal. | Förband: Bloodofjupiter | Dörrar: 19:00 | På scen: 20:00 | Pris: 222 SEK | Tickets: https://secure.tickster.com/sv/n8mhbfc0zg02ntd/products | Source: https://www.encoresundbyberg.se/events/mefisto-bloodofjupiter/",
+      "short_description": "Venue: Encore | Svenska death metal-pionjärer möter kompromisslös doomig death metal. | Förband: Bloodofjupiter | Dörrar: 19:00 | På scen: 20:00 | Pris: 222 SEK | Tickets: https://secure.tickster.com/sv/n8mhbfc0zg02ntd/products",
+      "source_url": "https://www.encoresundbyberg.se/events/mefisto-bloodofjupiter/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/st-jimi-sebastian-cricket-club/",
@@ -1883,6 +2073,25 @@
       "recurring": false
     },
     {
+      "id": "scraped:https://www.encoresundbyberg.se/events/crashdiet-unplugged/",
+      "summary": "Crashdïet Unplugged",
+      "title": "Crashdïet Unplugged",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-02-26T19:00:00+01:00",
+      "end": "2027-02-26T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | En enda kväll: Crashdïet akustiskt, med meet & greet, frågestund och historier – bara 50 biljetter. | Dörrar: 19:00 | På scen: 20:00 | Pris: 699 SEK | Tickets: https://www.tickster.com/se/sv/events/w5t3hyd79r60pu2/2027-02-26/unplugged-with-crashdiet | Source: https://www.encoresundbyberg.se/events/crashdiet-unplugged/",
+      "short_description": "Venue: Encore | En enda kväll: Crashdïet akustiskt, med meet & greet, frågestund och historier – bara 50 biljetter. | Dörrar: 19:00 | På scen: 20:00 | Pris: 699 SEK | Tickets: https://www.tickster.com/se/sv/events/w5t3hyd79r60pu2/2027-02-26/unplugged-with-crashdiet",
+      "source_url": "https://www.encoresundbyberg.se/events/crashdiet-unplugged/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "scraped:https://kollektivetlivet.se/event/clock-dva-the-cassandra-complex-rhys-fulber/",
       "summary": "Clock DVA + The Cassandra Complex + Rhys Fulber",
       "title": "Clock DVA + The Cassandra Complex + Rhys Fulber",
@@ -2016,6 +2225,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://www.encoresundbyberg.se/events/stacie-collins/",
+      "summary": "Stacie Collins",
+      "title": "Stacie Collins",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-03-04T18:00:00+01:00",
+      "end": "2027-03-04T21:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Nashvilles Stacie Collins är tillbaka med roadhouse-rock, country, blues och munspel. | Dörrar: 18:00 | På scen: 19:30 | Tickets: https://tickets.nortic.se/ticket/show/364115 | Source: https://www.encoresundbyberg.se/events/stacie-collins/",
+      "short_description": "Venue: Encore | Nashvilles Stacie Collins är tillbaka med roadhouse-rock, country, blues och munspel. | Dörrar: 18:00 | På scen: 19:30 | Tickets: https://tickets.nortic.se/ticket/show/364115",
+      "source_url": "https://www.encoresundbyberg.se/events/stacie-collins/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "scraped:https://kollektivetlivet.se/event/party-canon-internal-bleeding-guttural-slug/",
       "summary": "Party Cannon + Internal Bleeding + GUTTURAL SLUG – Party Canon + Internal Bleeding + GUTTURAL SLUG",
       "title": "Party Cannon + Internal Bleeding + GUTTURAL SLUG – Party Canon + Internal Bleeding + GUTTURAL SLUG",
@@ -2031,6 +2259,25 @@
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Death Metal, Metal | Price: 300 – 320 kr | PARTY CANNON (uk)https://www.facebook.com/PartyCannonUK Skottlands nykrönta slam-kungar debuterar i Sverige! Förvänta er ingenannat för | Tickets: https://tickets.nortic.se/ticket/show/361859 | Source: https://kollektivetlivet.se/event/party-canon-internal-bleeding-guttural-slug/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Death Metal, Metal | Price: 300 – 320 kr | PARTY CANNON (uk)https://www.facebook.com/PartyCannonUK Skottlands nykrönta slam-kungar debuterar i Sverige! Förvänta er ingenannat för | Tickets: https://tickets.nortic.se/ticket/show/361859",
       "source_url": "https://kollektivetlivet.se/event/party-canon-internal-bleeding-guttural-slug/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/cooper-con-2027/",
+      "summary": "Cooper Con 2027",
+      "title": "Cooper Con 2027",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-03-05T18:00:00+01:00",
+      "end": "2027-03-05T21:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Sveriges första Alice Cooper-mässa, med originalbasisten Dennis Dunaway och tributebandet The Nightmare. | Förband: The Nightmare, Carl Linnaeus | Dörrar: 18:00 | På scen: 19:00 | Pris: 395 SEK | Tickets: https://secure.tickster.com/sv/h3wwltppwf83cr0/products | Source: https://www.encoresundbyberg.se/events/cooper-con-2027/",
+      "short_description": "Venue: Encore | Sveriges första Alice Cooper-mässa, med originalbasisten Dennis Dunaway och tributebandet The Nightmare. | Förband: The Nightmare, Carl Linnaeus | Dörrar: 18:00 | På scen: 19:00 | Pris: 395 SEK | Tickets: https://secure.tickster.com/sv/h3wwltppwf83cr0/products",
+      "source_url": "https://www.encoresundbyberg.se/events/cooper-con-2027/",
       "html_link": "",
       "recurring": false
     },
@@ -2071,6 +2318,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=cm10b3QycWxlZ2Y4cWwxb2VvaHRkaWlya3NfMjAyNzAzMDZUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/m-ill-ion/",
+      "summary": "M.ill.ion",
+      "title": "M.ill.ion",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-03-06T19:00:00+01:00",
+      "end": "2027-03-06T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Double headline-show med melodisk hårdrock från M.ill.ion och Roulette. | Förband: Roulette | Dörrar: 19:00 | På scen: 20:00 | Pris: 250 SEK | Tickets: https://secure.tickster.com/2ayvvj0xva304k0 | Source: https://www.encoresundbyberg.se/events/m-ill-ion/",
+      "short_description": "Venue: Encore | Double headline-show med melodisk hårdrock från M.ill.ion och Roulette. | Förband: Roulette | Dörrar: 19:00 | På scen: 20:00 | Pris: 250 SEK | Tickets: https://secure.tickster.com/2ayvvj0xva304k0",
+      "source_url": "https://www.encoresundbyberg.se/events/m-ill-ion/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/the-embassy/",
@@ -2719,6 +2985,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://kollektivetlivet.se/event/charta-77-johan-johansson/",
+      "summary": "Charta 77 & Johan Johansson",
+      "title": "Charta 77 & Johan Johansson",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-04-10T19:00:00+02:00",
+      "end": "2027-04-10T23:00:00+02:00",
+      "location": "Kollektivet Livet (Stora scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Punk | Price: 370 – 420 kr | Charta 77 & Johan Johansson kommer till Kollektivet Livet den 10 april!!!Biljettsläpp torsdag 10 dec kl 10:00Putsa kängorna, värm upp st | Tickets: https://tickets.nortic.se/ticket/show/370105 | Source: https://kollektivetlivet.se/event/charta-77-johan-johansson/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Punk | Price: 370 – 420 kr | Charta 77 & Johan Johansson kommer till Kollektivet Livet den 10 april!!!Biljettsläpp torsdag 10 dec kl 10:00Putsa kängorna, värm upp st | Tickets: https://tickets.nortic.se/ticket/show/370105",
+      "source_url": "https://kollektivetlivet.se/event/charta-77-johan-johansson/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "scraped:https://kollektivetlivet.se/event/boy-in-space/",
       "summary": "Boy In Space",
       "title": "Boy In Space",
@@ -2831,6 +3116,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=cm10b3QycWxlZ2Y4cWwxb2VvaHRkaWlya3NfMjAyNzA0MTdUMTYwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/zeke/",
+      "summary": "Zeke",
+      "title": "Zeke",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-04-17T19:00:00+02:00",
+      "end": "2027-04-17T22:00:00+02:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Seattles speedrock-gudfäder Zeke river av punk i rasande tempo, med Cobra Cult och Ragehead som förband. | Förband: Cobra Cult & Ragehead | Dörrar: 19:00 | På scen: 20:00 | Pris: 225 SEK | Tickets: https://www.tickster.com/se/sv/events/4dmprgxmx8atnyx | Source: https://www.encoresundbyberg.se/events/zeke/",
+      "short_description": "Venue: Encore | Seattles speedrock-gudfäder Zeke river av punk i rasande tempo, med Cobra Cult och Ragehead som förband. | Förband: Cobra Cult & Ragehead | Dörrar: 19:00 | På scen: 20:00 | Pris: 225 SEK | Tickets: https://www.tickster.com/se/sv/events/4dmprgxmx8atnyx",
+      "source_url": "https://www.encoresundbyberg.se/events/zeke/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "s7rscdcephq88iodlujreba6t8_20270417T180000Z",
@@ -3175,6 +3479,25 @@
       "recurring": false
     },
     {
+      "id": "scraped:https://www.encoresundbyberg.se/events/paul-collins-beat/",
+      "summary": "The Paul Collins Beat",
+      "title": "The Paul Collins Beat",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-05-06T19:00:00+02:00",
+      "end": "2027-05-06T22:00:00+02:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Powerpopens gudfar spelar The Beat och The Nerves, med The Manikins som förband. | Förband: The Manikins | Dörrar: 19:00 | På scen: 20:00 | Pris: 195 SEK | Tickets: https://secure.tickster.com/sv/xm7uttbhnxdmwh9/products | Source: https://www.encoresundbyberg.se/events/paul-collins-beat/",
+      "short_description": "Venue: Encore | Powerpopens gudfar spelar The Beat och The Nerves, med The Manikins som förband. | Förband: The Manikins | Dörrar: 19:00 | På scen: 20:00 | Pris: 195 SEK | Tickets: https://secure.tickster.com/sv/xm7uttbhnxdmwh9/products",
+      "source_url": "https://www.encoresundbyberg.se/events/paul-collins-beat/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "scraped:https://kollektivetlivet.se/event/the-orb/",
       "summary": "The Orb",
       "title": "The Orb",
@@ -3325,6 +3648,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=OWhxMHNtdGhmZWJ0aDJ2NDJvamw3b3B0bG9fMjAyNzA1MTZUMTIwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/nikki-hill/",
+      "summary": "Nikki Hill",
+      "title": "Nikki Hill",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-05-16T18:00:00+02:00",
+      "end": "2027-05-16T21:00:00+02:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Ösig rock, roots och soul, som om Tina Turner frontade AC/DC. | Dörrar: 18:00 | På scen: 19:30 | Tickets: https://tickets.nortic.se/ticket/show/364502 | Source: https://www.encoresundbyberg.se/events/nikki-hill/",
+      "short_description": "Venue: Encore | Ösig rock, roots och soul, som om Tina Turner frontade AC/DC. | Dörrar: 18:00 | På scen: 19:30 | Tickets: https://tickets.nortic.se/ticket/show/364502",
+      "source_url": "https://www.encoresundbyberg.se/events/nikki-hill/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20270517T160000Z",
