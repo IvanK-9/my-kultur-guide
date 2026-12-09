@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:11:35.549569+01:00",
+  "generated_at": "2026-12-09T22:54:17.479570+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -95,63 +95,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjEyMDdUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://www.encoresundbyberg.se/events/hardrockskoren/",
-      "summary": "Hårdrockskören",
-      "title": "Hårdrockskören",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-08T18:30:00+01:00",
-      "end": "2026-12-08T21:30:00+01:00",
-      "location": "Encore, Sundbyberg",
-      "description": "Venue: Encore | Hårdrockskören leder publiken i allsång – hårdrock i körformat på Encores scen. | Dörrar: 18:30 | På scen: 19:00 | Pris: 50 SEK | Tickets: https://www.tickster.com/se/sv/events/8ptcntbf8v7t7xp | Source: https://www.encoresundbyberg.se/events/hardrockskoren/",
-      "short_description": "Venue: Encore | Hårdrockskören leder publiken i allsång – hårdrock i körformat på Encores scen. | Dörrar: 18:30 | På scen: 19:00 | Pris: 50 SEK | Tickets: https://www.tickster.com/se/sv/events/8ptcntbf8v7t7xp",
-      "source_url": "https://www.encoresundbyberg.se/events/hardrockskoren/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
-      "summary": "Mental Cruelty + Ov Sulfur + Extermination Dismemberment + Acranius",
-      "title": "Mental Cruelty + Ov Sulfur + Extermination Dismemberment + Acranius",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-08T18:30:00+01:00",
-      "end": "2026-12-08T22:30:00+01:00",
-      "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Death Metal, Deathcore, Metal | Price: 350 – 400 kr | Mental Cruelty kommer till Kollektivet Livet den 8 december!!!Konserten arrangeras av FKP Scorpio & Kollektivet LivetSupport: Ov Sulfur + Extermination | Source: https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Death Metal, Deathcore, Metal | Price: 350 – 400 kr | Mental Cruelty kommer till Kollektivet Livet den 8 december!!!Konserten arrangeras av FKP Scorpio & Kollektivet LivetSupport: Ov Sulfur + Extermination",
-      "source_url": "https://kollektivetlivet.se/event/mental-cruelty-ov-sulfur-extermination-dismemberment-acranius-mental-cruelty/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://www.meetup.com/stockholm-polyglot-meetup-group/events/317105747/",
-      "summary": "Polyglot Evening 🗣️🤩",
-      "title": "Polyglot Evening 🗣️🤩",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-08T19:00:00+01:00",
-      "end": "2026-12-08T21:30:00+01:00",
-      "location": "Trolls Hornsgatan, Hornsgatan 66b, 118 21 Stockholm",
-      "description": "Venue: Stockholm Polyglots (Meetup) | Language exchange & social meetup (Stockholm Polyglots). 🌍 STOCKHOLM POLYGLOTS - a community where languages, curiosity, and different backgrounds are celebrated. No matter how many languages you speak – beginners and seasoned polyglots alike are welcome! W | Source: https://www.meetup.com/stockholm-polyglot-meetup-group/events/317105747/",
-      "short_description": "Venue: Stockholm Polyglots (Meetup) | Language exchange & social meetup (Stockholm Polyglots). 🌍 STOCKHOLM POLYGLOTS - a community where languages, curiosity, and different backgrounds are celebrated. No matter how many languages you speak – beginners and seasoned polyglots alike are welcome! W",
-      "source_url": "https://www.meetup.com/stockholm-polyglot-meetup-group/events/317105747/",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/aret-var-extrainsatt-datum-aret-var/",
@@ -3458,6 +3401,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNzA1MDNUMTYwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/harakiri-for-the-sky-afsky/",
+      "summary": "Harakiri for the Sky + Afsky",
+      "title": "Harakiri for the Sky + Afsky",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-05-03T18:30:00+02:00",
+      "end": "2027-05-03T22:30:00+02:00",
+      "location": "Kollektivet Livet (Stora scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Black Metal, Metal, Post-Black Metal | Price: 375 – 425 kr | Harakiri for the Sky + Afsky kommer till Kollektivet Livet den 3 maj! Två av den moderna black metal-scenens mest särpräglade akter mö | Tickets: https://tickets.nortic.se/ticket/show/370074 | Source: https://kollektivetlivet.se/event/harakiri-for-the-sky-afsky/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Black Metal, Metal, Post-Black Metal | Price: 375 – 425 kr | Harakiri for the Sky + Afsky kommer till Kollektivet Livet den 3 maj! Två av den moderna black metal-scenens mest särpräglade akter mö | Tickets: https://tickets.nortic.se/ticket/show/370074",
+      "source_url": "https://kollektivetlivet.se/event/harakiri-for-the-sky-afsky/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/ben-caplan-stockholm/",
