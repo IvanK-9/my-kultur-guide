@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:54:17.479570+01:00",
+  "generated_at": "2026-12-11T00:39:53.744731+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -97,25 +97,6 @@
       "recurring": true
     },
     {
-      "id": "scraped:https://kollektivetlivet.se/event/aret-var-extrainsatt-datum-aret-var/",
-      "summary": "Året Var | Extrainsatt datum",
-      "title": "Året Var | Extrainsatt datum",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-10T19:00:00+01:00",
-      "end": "2026-12-10T23:00:00+01:00",
-      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Progg, Rock | Price: 295 – 315 kr | Året Var kommer till Kollektivet Livet den 10 december!!! EXTRAINSATT DATUMDen 4 september, en vecka före riksdagsvalet, släpper proggbande | Tickets: https://tickets.nortic.se/ticket/show/363144 | Source: https://kollektivetlivet.se/event/aret-var-extrainsatt-datum-aret-var/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Progg, Rock | Price: 295 – 315 kr | Året Var kommer till Kollektivet Livet den 10 december!!! EXTRAINSATT DATUMDen 4 september, en vecka före riksdagsvalet, släpper proggbande | Tickets: https://tickets.nortic.se/ticket/show/363144",
-      "source_url": "https://kollektivetlivet.se/event/aret-var-extrainsatt-datum-aret-var/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
       "id": "scraped:https://www.encoresundbyberg.se/events/the-nomads/",
       "summary": "The Nomads",
       "title": "The Nomads",
@@ -193,8 +174,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-15/",
-      "summary": "Klubb i Slottet",
-      "title": "Klubb i Slottet",
+      "summary": "Bangers i Slottet",
+      "title": "Bangers i Slottet",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -288,8 +269,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-16/",
-      "summary": "Klubb i Slottet",
-      "title": "Klubb i Slottet",
+      "summary": "Bangers i Slottet",
+      "title": "Bangers i Slottet",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -421,8 +402,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-17/",
-      "summary": "Klubb i Slottet",
-      "title": "Klubb i Slottet",
+      "summary": "Bangers i Slottet",
+      "title": "Bangers i Slottet",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -554,8 +535,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-18/",
-      "summary": "Klubb i Slottet",
-      "title": "Klubb i Slottet",
+      "summary": "Bangers i Slottet",
+      "title": "Bangers i Slottet",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -621,9 +602,9 @@
       "color_id": "",
       "start": "2026-12-25T19:00:00+01:00",
       "end": "2026-12-25T23:00:00+01:00",
-      "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Pop, Punk, Rock | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet den 25 december!Diskopunk är ett liveband med den absoluta övertygelsen att varje låt är en sm | Tickets: https://tickets.nortic.se/ticket/show/365039 | Source: https://kollektivetlivet.se/event/diskopunk/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Pop, Punk, Rock | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet den 25 december!Diskopunk är ett liveband med den absoluta övertygelsen att varje låt är en sm | Tickets: https://tickets.nortic.se/ticket/show/365039",
+      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Pop, Punk, Rock, Stora Scen | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet den 25 december!Diskopunk är ett liveband med den absoluta övertygelsen att varje låt är en sm | Tickets: https://tickets.nortic.se/ticket/show/365039 | Source: https://kollektivetlivet.se/event/diskopunk/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Pop, Punk, Rock, Stora Scen | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet den 25 december!Diskopunk är ett liveband med den absoluta övertygelsen att varje låt är en sm | Tickets: https://tickets.nortic.se/ticket/show/365039",
       "source_url": "https://kollektivetlivet.se/event/diskopunk/",
       "html_link": "",
       "recurring": false
@@ -649,8 +630,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-19/",
-      "summary": "Klubb i Slottet",
-      "title": "Klubb i Slottet",
+      "summary": "Bangers i Slottet (Juldagen)",
+      "title": "Bangers i Slottet (Juldagen)",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -660,8 +641,8 @@
       "start": "2026-12-25T22:00:00+01:00",
       "end": "2026-12-26T03:00:00+01:00",
       "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h | Source: https://kollektivetlivet.se/event/klubb-i-slottet-19/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h",
+      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira juldagen med bangers i Slottet i Hallen! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår j� | Source: https://kollektivetlivet.se/event/klubb-i-slottet-19/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira juldagen med bangers i Slottet i Hallen! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår j�",
       "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-19/",
       "html_link": "",
       "recurring": false
@@ -706,8 +687,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-20/",
-      "summary": "Klubb i Slottet",
-      "title": "Klubb i Slottet",
+      "summary": "Bangers i Slottet (Annandag jul)",
+      "title": "Bangers i Slottet (Annandag jul)",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -781,6 +762,44 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+      "summary": "PowerPoints & Långburk",
+      "title": "PowerPoints & Långburk",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2026-12-29T16:00:00+01:00",
+      "end": "2026-12-29T20:30:00+01:00",
+      "location": "Kollektivet Livet (Hallen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Barhäng, Föreläsningar | Efter succepremiären kör vi igen! PowerPoints & Långburk i Hallen den 29 december! För dig som känner att det brukar va för lite öl på förelä | Source: https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Barhäng, Föreläsningar | Efter succepremiären kör vi igen! PowerPoints & Långburk i Hallen den 29 december! För dig som känner att det brukar va för lite öl på förelä",
+      "source_url": "https://kollektivetlivet.se/event/powerpoints-langburk-2/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+      "summary": "Bangers i Slottet (Nyårsafton)",
+      "title": "Bangers i Slottet (Nyårsafton)",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2026-12-31T22:00:00+01:00",
+      "end": "2027-01-01T03:00:00+01:00",
+      "location": "Kollektivet Livet (Hallen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci | Source: https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci",
+      "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "scraped:https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
       "summary": "Sthlm EMO Club Nyår",
       "title": "Sthlm EMO Club Nyår",
@@ -796,6 +815,25 @@
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Emo, High 5ive, Pop-punk | Price: 195 – 370 kr | Fira in det nya året med Stockholm EMO Club hos Kollektivet Livet! OBS! Det finns 2 biljettyper: Early Entry + Bubbel - kl 22.00-05.00Välkommen | Tickets: https://tickets.nortic.se/ticket/show/367611 | Source: https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Emo, High 5ive, Pop-punk | Price: 195 – 370 kr | Fira in det nya året med Stockholm EMO Club hos Kollektivet Livet! OBS! Det finns 2 biljettyper: Early Entry + Bubbel - kl 22.00-05.00Välkommen | Tickets: https://tickets.nortic.se/ticket/show/367611",
       "source_url": "https://kollektivetlivet.se/event/sthlm-emo-club-nyar/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+      "summary": "Bangers i Slottet (Nyårsdagen)",
+      "title": "Bangers i Slottet (Nyårsdagen)",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-01-01T22:00:00+01:00",
+      "end": "2027-01-02T03:00:00+01:00",
+      "location": "Kollektivet Livet (Hallen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci | Source: https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci",
+      "source_url": "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
       "html_link": "",
       "recurring": false
     },
@@ -836,6 +874,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=czdyc2NkY2VwaHE4OGlvZGx1anJlYmE2dDhfMjAyNzAxMDJUMTkwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/bangers-i-slottet/",
+      "summary": "Bangers i Slottet",
+      "title": "Bangers i Slottet",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-01-02T22:00:00+01:00",
+      "end": "2027-01-03T03:00:00+01:00",
+      "location": "Kollektivet Livet (Hallen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci | Source: https://kollektivetlivet.se/event/bangers-i-slottet/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci",
+      "source_url": "https://kollektivetlivet.se/event/bangers-i-slottet/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "9hq0smthfebth2v42ojl7optlo_20270103T130000Z",
