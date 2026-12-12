@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:00:15.222823+01:00",
+  "generated_at": "2026-12-12T23:50:08.247869+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -95,82 +95,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjEyMDdUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-15/",
-      "summary": "Bangers i Slottet",
-      "title": "Bangers i Slottet",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-11T22:00:00+01:00",
-      "end": "2026-12-12T03:00:00+01:00",
-      "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h | Source: https://kollektivetlivet.se/event/klubb-i-slottet-15/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h",
-      "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-15/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://www.encoresundbyberg.se/events/strindbergs-extrakonsert/",
-      "summary": "Strindbergs (Extrakonsert)",
-      "title": "Strindbergs (Extrakonsert)",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-12T18:00:00+01:00",
-      "end": "2026-12-12T21:00:00+01:00",
-      "location": "Encore, Sundbyberg",
-      "description": "Venue: Encore | Extra datum! Strindbergs och The Nomads igen, eftersom första kvällen sålde slut. | Förband: The Nomads | Dörrar: 18:00 | På scen: 20:00 | Pris: 295 SEK | Tickets: https://secure.tickster.com/j279kljpm2fx3j4 | Source: https://www.encoresundbyberg.se/events/strindbergs-extrakonsert/",
-      "short_description": "Venue: Encore | Extra datum! Strindbergs och The Nomads igen, eftersom första kvällen sålde slut. | Förband: The Nomads | Dörrar: 18:00 | På scen: 20:00 | Pris: 295 SEK | Tickets: https://secure.tickster.com/j279kljpm2fx3j4",
-      "source_url": "https://www.encoresundbyberg.se/events/strindbergs-extrakonsert/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/korsvagen-2/",
-      "summary": "Korsvägen + theHANDS",
-      "title": "Korsvägen + theHANDS",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-12T19:00:00+01:00",
-      "end": "2026-12-12T23:00:00+01:00",
-      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Indiepop, Stora Scen, pop | Price: 220 – 240 kr | Korsvägen + TheHANDS kommer till Kollektivet Livet den 12 december!!!Korsvägen gör indiepop för stora känslor. Göteborgstrion | Tickets: https://tickets.nortic.se/ticket/show/362850 | Source: https://kollektivetlivet.se/event/korsvagen-2/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indiepop, Stora Scen, pop | Price: 220 – 240 kr | Korsvägen + TheHANDS kommer till Kollektivet Livet den 12 december!!!Korsvägen gör indiepop för stora känslor. Göteborgstrion | Tickets: https://tickets.nortic.se/ticket/show/362850",
-      "source_url": "https://kollektivetlivet.se/event/korsvagen-2/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/vinterland/",
-      "summary": "Vinterland Releaseparty",
-      "title": "Vinterland Releaseparty",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-12T19:00:00+01:00",
-      "end": "2026-12-12T23:00:00+01:00",
-      "location": "Kollektivet Livet (Stora Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Black Metal, Lilla Scen, Metal | Price: 190 – 240 kr | On the 12th of December Vinterland invites you to one special evening in Stockholm, Sweden. This evening will mark their release of the anniversary edition | Tickets: https://tickets.nortic.se/ticket/show/365749 | Source: https://kollektivetlivet.se/event/vinterland/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Black Metal, Lilla Scen, Metal | Price: 190 – 240 kr | On the 12th of December Vinterland invites you to one special evening in Stockholm, Sweden. This evening will mark their release of the anniversary edition | Tickets: https://tickets.nortic.se/ticket/show/365749",
-      "source_url": "https://kollektivetlivet.se/event/vinterland/",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "s7rscdcephq88iodlujreba6t8_20261212T190000Z",
