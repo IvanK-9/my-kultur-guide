@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:39:53.744731+01:00",
+  "generated_at": "2026-12-12T01:00:15.222823+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -95,82 +95,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjEyMDdUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://www.encoresundbyberg.se/events/the-nomads/",
-      "summary": "The Nomads",
-      "title": "The Nomads",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-11T18:00:00+01:00",
-      "end": "2026-12-11T21:00:00+01:00",
-      "location": "Encore, Sundbyberg",
-      "description": "Venue: Encore | Slutsålt! Missade du fredagen? Extrakonsert lördag 12 december med samma två band. | Förband: Strindbergs | Dörrar: 18:00 | På scen: 20:00 | Pris: 295 SEK | Tickets: https://secure.tickster.com/vjt9epptgjndkaw | Source: https://www.encoresundbyberg.se/events/the-nomads/",
-      "short_description": "Venue: Encore | Slutsålt! Missade du fredagen? Extrakonsert lördag 12 december med samma två band. | Förband: Strindbergs | Dörrar: 18:00 | På scen: 20:00 | Pris: 295 SEK | Tickets: https://secure.tickster.com/vjt9epptgjndkaw",
-      "source_url": "https://www.encoresundbyberg.se/events/the-nomads/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/shitkid-shitkid/",
-      "summary": "ShitKid",
-      "title": "ShitKid",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-11T19:00:00+01:00",
-      "end": "2026-12-11T23:00:00+01:00",
-      "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Anti-pop, Indie Rock, Punk | Price: 295 – 315 kr | ShitKid kommer till Kollektivet Livet den 11 december! HEJ alla skitungar! Det är jag, Åsa ShitKid Söderqvist :P Jag bjuder härmed in | Tickets: https://tickets.nortic.se/ticket/show/363513 | Source: https://kollektivetlivet.se/event/shitkid-shitkid/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Anti-pop, Indie Rock, Punk | Price: 295 – 315 kr | ShitKid kommer till Kollektivet Livet den 11 december! HEJ alla skitungar! Det är jag, Åsa ShitKid Söderqvist :P Jag bjuder härmed in | Tickets: https://tickets.nortic.se/ticket/show/363513",
-      "source_url": "https://kollektivetlivet.se/event/shitkid-shitkid/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/aret-var/",
-      "summary": "Året Var",
-      "title": "Året Var",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-11T19:30:00+01:00",
-      "end": "2026-12-11T23:30:00+01:00",
-      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Progg, Rock | Price: 295 kr | Året Var kommer till Kollektivet Livet den 11 december!!!OBS! Detta datum är slutsålt, missa inte att vi har ett extrainsatt datum den 10 | Tickets: https://tickets.nortic.se/ticket/show/356762 | Source: https://kollektivetlivet.se/event/aret-var/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Progg, Rock | Price: 295 kr | Året Var kommer till Kollektivet Livet den 11 december!!!OBS! Detta datum är slutsålt, missa inte att vi har ett extrainsatt datum den 10 | Tickets: https://tickets.nortic.se/ticket/show/356762",
-      "source_url": "https://kollektivetlivet.se/event/aret-var/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://www.nortic.se/ticket/event/77171",
-      "summary": "Jordsjuk + Regnvm Animale",
-      "title": "Jordsjuk + Regnvm Animale",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-11T20:00:00+01:00",
-      "end": "2026-12-11T23:59:00+01:00",
-      "location": "Klubb Fredagsmangel, Jakobsberg",
-      "description": "Venue: Klubb Fredagsmangel | Jordsjuk (NOR) Black Metal | Regnvm Animale (SWE) Black Metal/Crust | Source: https://www.nortic.se/ticket/event/77171",
-      "short_description": "Venue: Klubb Fredagsmangel | Jordsjuk (NOR) Black Metal | Regnvm Animale (SWE) Black Metal/Crust",
-      "source_url": "https://www.nortic.se/ticket/event/77171",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-15/",
@@ -1651,6 +1575,25 @@
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Deathcore, Metal | Price: 375 – 395 kr | Signs of the Swarm kommer till Kollektivet Livet den 10 februari!!!Support: TEN56 + Oceans Ate Alaska + Face YourselfKonserten arrangeras av FKP Scorpio &a | Tickets: https://tickets.nortic.se/ticket/show/358817 | Source: https://kollektivetlivet.se/event/signs-of-the-swarm-ten56-oceans-ate-alaska-face-yourself/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Deathcore, Metal | Price: 375 – 395 kr | Signs of the Swarm kommer till Kollektivet Livet den 10 februari!!!Support: TEN56 + Oceans Ate Alaska + Face YourselfKonserten arrangeras av FKP Scorpio &a | Tickets: https://tickets.nortic.se/ticket/show/358817",
       "source_url": "https://kollektivetlivet.se/event/signs-of-the-swarm-ten56-oceans-ate-alaska-face-yourself/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/skloss/",
+      "summary": "SKLOSS",
+      "title": "SKLOSS",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-02-10T19:00:00+01:00",
+      "end": "2027-02-10T22:00:00+01:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Tung psykedelia och post-metal-drönare från Austin och Glasgow, en krossande och svävande ljudvägg. | Dörrar: 19:00 | På scen: 20:00 | Pris: 195 SEK | Tickets: https://secure.tickster.com/4wzdg53g4f4g3zb | Source: https://www.encoresundbyberg.se/events/skloss/",
+      "short_description": "Venue: Encore | Tung psykedelia och post-metal-drönare från Austin och Glasgow, en krossande och svävande ljudvägg. | Dörrar: 19:00 | På scen: 20:00 | Pris: 195 SEK | Tickets: https://secure.tickster.com/4wzdg53g4f4g3zb",
+      "source_url": "https://www.encoresundbyberg.se/events/skloss/",
       "html_link": "",
       "recurring": false
     },
@@ -3289,6 +3232,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://kollektivetlivet.se/event/rekordaren/",
+      "summary": "Rekordåren",
+      "title": "Rekordåren",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-04-24T19:00:00+02:00",
+      "end": "2027-04-24T23:00:00+02:00",
+      "location": "Kollektivet Livet (Stora scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Indie Pop, Indie Rock | Price: 270 – 320 kr | Rekordåren kommer till Kollektivet Livet den 24 april!Rekordårens musik är en blinkning till ett annat Sverige - göteborgsk indie som | Tickets: https://tickets.nortic.se/ticket/show/370955 | Source: https://kollektivetlivet.se/event/rekordaren/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Indie Pop, Indie Rock | Price: 270 – 320 kr | Rekordåren kommer till Kollektivet Livet den 24 april!Rekordårens musik är en blinkning till ett annat Sverige - göteborgsk indie som | Tickets: https://tickets.nortic.se/ticket/show/370955",
+      "source_url": "https://kollektivetlivet.se/event/rekordaren/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "scraped:https://kollektivetlivet.se/event/andy-and-the-rockets/",
       "summary": "Andy and the Rockets",
       "title": "Andy and the Rockets",
@@ -3555,6 +3517,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://kollektivetlivet.se/event/silverlake-murder-antimere-mule/",
+      "summary": "Silverlake Murder + Antimere + Mule",
+      "title": "Silverlake Murder + Antimere + Mule",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-05-08T19:30:00+02:00",
+      "end": "2027-05-08T23:30:00+02:00",
+      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Deathcore, Hardcore, Metal, Metalcore | Price: 200 – 250 kr | Silverlake Murder + Antimere + Mule | Tickets: https://tickets.nortic.se/ticket/show/371049 | Source: https://kollektivetlivet.se/event/silverlake-murder-antimere-mule/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Deathcore, Hardcore, Metal, Metalcore | Price: 200 – 250 kr | Silverlake Murder + Antimere + Mule | Tickets: https://tickets.nortic.se/ticket/show/371049",
+      "source_url": "https://kollektivetlivet.se/event/silverlake-murder-antimere-mule/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "s7rscdcephq88iodlujreba6t8_20270508T180000Z",
       "summary": "Hanuman Chalisa & Havan (Zoom)",
       "title": "Hanuman Chalisa & Havan (Zoom)",
@@ -3764,6 +3745,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://kollektivetlivet.se/event/the-wellermen/",
+      "summary": "The Wellermen",
+      "title": "The Wellermen",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-05-22T19:00:00+02:00",
+      "end": "2027-05-22T23:00:00+02:00",
+      "location": "Kollektivet Livet (Stora scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 295 – 345 kr | The Wellermen kommer till Kollektivet Livet den 22 maj!Med över 270 miljoner streams världen över, slutsålda turnéer i Storbrit | Tickets: https://tickets.nortic.se/ticket/show/370336 | Source: https://kollektivetlivet.se/event/the-wellermen/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert | Price: 295 – 345 kr | The Wellermen kommer till Kollektivet Livet den 22 maj!Med över 270 miljoner streams världen över, slutsålda turnéer i Storbrit | Tickets: https://tickets.nortic.se/ticket/show/370336",
+      "source_url": "https://kollektivetlivet.se/event/the-wellermen/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "s7rscdcephq88iodlujreba6t8_20270522T180000Z",
       "summary": "Hanuman Chalisa & Havan (Zoom)",
       "title": "Hanuman Chalisa & Havan (Zoom)",
@@ -3931,6 +3931,44 @@
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Alternativ Rock, Post-punk | Price: 250 – 300 kr | Sylvie | Tickets: https://tickets.nortic.se/ticket/show/366555 | Source: https://kollektivetlivet.se/event/sylvies-head/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Alternativ Rock, Post-punk | Price: 250 – 300 kr | Sylvie | Tickets: https://tickets.nortic.se/ticket/show/366555",
       "source_url": "https://kollektivetlivet.se/event/sylvies-head/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/wolf-parade-stockholm-wolf-parade/",
+      "summary": "Wolf Parade | Stockholm",
+      "title": "Wolf Parade | Stockholm",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-06-10T18:30:00+02:00",
+      "end": "2027-06-10T22:30:00+02:00",
+      "location": "Kollektivet Livet (Stora scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Indierock | Price: 350 – 400 kr | Wolf Parade kommer till Kollektivet Livet 10 juni 2027! Det kanadensiska indierockbandet Wolf Parade intar scenen på Kollektivet Livet. Bandet bildad | Tickets: https://tickets.nortic.se/ticket/show/366321 | Source: https://kollektivetlivet.se/event/wolf-parade-stockholm-wolf-parade/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Indierock | Price: 350 – 400 kr | Wolf Parade kommer till Kollektivet Livet 10 juni 2027! Det kanadensiska indierockbandet Wolf Parade intar scenen på Kollektivet Livet. Bandet bildad | Tickets: https://tickets.nortic.se/ticket/show/366321",
+      "source_url": "https://kollektivetlivet.se/event/wolf-parade-stockholm-wolf-parade/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/black-flag/",
+      "summary": "Black Flag",
+      "title": "Black Flag",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-06-10T19:00:00+02:00",
+      "end": "2027-06-10T23:00:00+02:00",
+      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Punk | Price: 350 – 400 kr | Black Flag kommer till Kollektivet Livet den 10 juni! En av hardcorepunkens verkliga pionjärer återvänder till Sverige! Det är fö | Tickets: https://tickets.nortic.se/ticket/show/370324 | Source: https://kollektivetlivet.se/event/black-flag/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Punk | Price: 350 – 400 kr | Black Flag kommer till Kollektivet Livet den 10 juni! En av hardcorepunkens verkliga pionjärer återvänder till Sverige! Det är fö | Tickets: https://tickets.nortic.se/ticket/show/370324",
+      "source_url": "https://kollektivetlivet.se/event/black-flag/",
       "html_link": "",
       "recurring": false
     }
