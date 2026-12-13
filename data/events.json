@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:50:08.247869+01:00",
+  "generated_at": "2026-12-13T23:25:10.337462+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -116,25 +116,6 @@
       "recurring": true
     },
     {
-      "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-16/",
-      "summary": "Bangers i Slottet",
-      "title": "Bangers i Slottet",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-12T22:00:00+01:00",
-      "end": "2026-12-13T03:00:00+01:00",
-      "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h | Source: https://kollektivetlivet.se/event/klubb-i-slottet-16/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h",
-      "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-16/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
       "id": "9hq0smthfebth2v42ojl7optlo_20261213T130000Z",
       "summary": "Sunday Program: Kirtan & Prasad (Hare Krishna Temple)",
       "title": "Sunday Program: Kirtan & Prasad (Hare Krishna Temple)",
@@ -152,25 +133,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=OWhxMHNtdGhmZWJ0aDJ2NDJvamw3b3B0bG9fMjAyNjEyMTNUMTMwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://tickets.nortic.se/ticket/event/84063",
-      "summary": "«Мария Стюарт» Шиллер. ПРЕМЬЕРА!",
-      "title": "«Мария Стюарт» Шиллер. ПРЕМЬЕРА!",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-13T18:00:00+01:00",
-      "end": "2026-12-13T19:30:00+01:00",
-      "location": "Scenen, Stockholm (Gárbo teater)",
-      "description": "Venue: Gárbo teater (Nortic 2801) | Theatre in Russian (Gárbo teater): Трагедия. Шиллер | Source: https://tickets.nortic.se/ticket/event/84063",
-      "short_description": "Venue: Gárbo teater (Nortic 2801) | Theatre in Russian (Gárbo teater): Трагедия. Шиллер",
-      "source_url": "https://tickets.nortic.se/ticket/event/84063",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261214T170000Z",
@@ -3893,6 +3855,25 @@
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Punk | Price: 350 – 400 kr | Black Flag kommer till Kollektivet Livet den 10 juni! En av hardcorepunkens verkliga pionjärer återvänder till Sverige! Det är fö | Tickets: https://tickets.nortic.se/ticket/show/370324 | Source: https://kollektivetlivet.se/event/black-flag/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Punk | Price: 350 – 400 kr | Black Flag kommer till Kollektivet Livet den 10 juni! En av hardcorepunkens verkliga pionjärer återvänder till Sverige! Det är fö | Tickets: https://tickets.nortic.se/ticket/show/370324",
       "source_url": "https://kollektivetlivet.se/event/black-flag/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/uk-subs/",
+      "summary": "UK Subs",
+      "title": "UK Subs",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-06-11T19:00:00+02:00",
+      "end": "2027-06-11T23:00:00+02:00",
+      "location": "Kollektivet Livet (Stora scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Punk, Skatepunk | Price: 495 – 545 kr | Femtio år av brittisk punk! Och fortfarande inte ett gram hög­tidlighet i sikte. Det här är låtar som ska vrålas, svet | Tickets: https://tickets.nortic.se/ticket/show/357526 | Source: https://kollektivetlivet.se/event/uk-subs/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Punk, Skatepunk | Price: 495 – 545 kr | Femtio år av brittisk punk! Och fortfarande inte ett gram hög­tidlighet i sikte. Det här är låtar som ska vrålas, svet | Tickets: https://tickets.nortic.se/ticket/show/357526",
+      "source_url": "https://kollektivetlivet.se/event/uk-subs/",
       "html_link": "",
       "recurring": false
     }
