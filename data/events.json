@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:25:10.337462+01:00",
+  "generated_at": "2026-12-15T03:58:33.408410+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -152,25 +152,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjEyMTRUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/the-ocean-hypno5e-pothamus/",
-      "summary": "The Ocean + Hypno5e + Pothamus",
-      "title": "The Ocean + Hypno5e + Pothamus",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-14T19:00:00+01:00",
-      "end": "2026-12-14T23:00:00+01:00",
-      "location": "Kollektivet Livet (Stora Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Metal, Postrock, Progressive Metal, Sludge | Price: 395 – 445 kr | The Ocean + Hypno5e + Pothamus kommer till Kollektivet Livet den 14 december!Konserten arrangeras av FKP Scorpio & Kollektivet LivetDe flesta band hade | Tickets: https://tickets.nortic.se/ticket/show/349249 | Source: https://kollektivetlivet.se/event/the-ocean-hypno5e-pothamus/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Metal, Postrock, Progressive Metal, Sludge | Price: 395 – 445 kr | The Ocean + Hypno5e + Pothamus kommer till Kollektivet Livet den 14 december!Konserten arrangeras av FKP Scorpio & Kollektivet LivetDe flesta band hade | Tickets: https://tickets.nortic.se/ticket/show/349249",
-      "source_url": "https://kollektivetlivet.se/event/the-ocean-hypno5e-pothamus/",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/marshall-from-kl-uran-gbg-clutter/",
@@ -3214,8 +3195,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/boundaries/",
-      "summary": "Boundaries",
-      "title": "Boundaries",
+      "summary": "Boundaries + Distant + Heavensgate + Crowquill – Boundaries",
+      "title": "Boundaries + Distant + Heavensgate + Crowquill – Boundaries",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -3225,8 +3206,8 @@
       "start": "2027-04-30T19:00:00+02:00",
       "end": "2027-04-30T23:00:00+02:00",
       "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Metalcore | Price: 370 – 390 kr | BOUNDARIESKonserten arrangeras av FKP Scorpio och Kollektivet LivetÅldersgräns: 20 år (18+ med... | Tickets: https://tickets.nortic.se/ticket/show/362259 | Source: https://kollektivetlivet.se/event/boundaries/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Metalcore | Price: 370 – 390 kr | BOUNDARIESKonserten arrangeras av FKP Scorpio och Kollektivet LivetÅldersgräns: 20 år (18+ med... | Tickets: https://tickets.nortic.se/ticket/show/362259",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Metalcore | Price: 370 – 390 kr | BOUNDARIESKonserten arrangeras av FKP Scorpio och Kollektivet LivetÅldersgräns: 20 år (18+ med förköpsbiljett).Supports: Distant | Tickets: https://tickets.nortic.se/ticket/show/362259 | Source: https://kollektivetlivet.se/event/boundaries/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Hardcore, Metalcore | Price: 370 – 390 kr | BOUNDARIESKonserten arrangeras av FKP Scorpio och Kollektivet LivetÅldersgräns: 20 år (18+ med förköpsbiljett).Supports: Distant | Tickets: https://tickets.nortic.se/ticket/show/362259",
       "source_url": "https://kollektivetlivet.se/event/boundaries/",
       "html_link": "",
       "recurring": false
