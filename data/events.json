@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:58:33.408410+01:00",
+  "generated_at": "2026-12-16T03:42:38.146717+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -1176,6 +1176,25 @@
       "description": "Venue: Kollektivet Livet | Genre: Konsert, Heavy Metal, Metal | Price: 299 kr | The rematch is here! Three years after their legendary show in Stockholm, Tyrann and Century return for another highly anticipated performance.This time, t | Tickets: https://tickets.nortic.se/ticket/show/348592 | Source: https://kollektivetlivet.se/event/chaos-fest-iv-tyrann-century-mutation/",
       "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Heavy Metal, Metal | Price: 299 kr | The rematch is here! Three years after their legendary show in Stockholm, Tyrann and Century return for another highly anticipated performance.This time, t | Tickets: https://tickets.nortic.se/ticket/show/348592",
       "source_url": "https://kollektivetlivet.se/event/chaos-fest-iv-tyrann-century-mutation/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/the-hawkins-det-stora-bla-vik-haedan/",
+      "summary": "The Hawkins + Det Stora Blå + Vik Hædan",
+      "title": "The Hawkins + Det Stora Blå + Vik Hædan",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-01-30T19:30:00+01:00",
+      "end": "2027-01-30T23:30:00+01:00",
+      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, rock | Price: 200 – 250 kr | The Hawkins + Det Stora Blå + Vik Hædan kommer till Kollektivet Livet den 30 jan!THE HAWKINSThe Hawkins förenar sylvassa riff, stora melod | Tickets: https://tickets.nortic.se/ticket/show/371443 | Source: https://kollektivetlivet.se/event/the-hawkins-det-stora-bla-vik-haedan/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, rock | Price: 200 – 250 kr | The Hawkins + Det Stora Blå + Vik Hædan kommer till Kollektivet Livet den 30 jan!THE HAWKINSThe Hawkins förenar sylvassa riff, stora melod | Tickets: https://tickets.nortic.se/ticket/show/371443",
+      "source_url": "https://kollektivetlivet.se/event/the-hawkins-det-stora-bla-vik-haedan/",
       "html_link": "",
       "recurring": false
     },
