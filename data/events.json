@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:42:38.146717+01:00",
+  "generated_at": "2026-12-16T18:40:01.298365+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -383,8 +383,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/diskopunk/",
-      "summary": "Diskopunk",
-      "title": "Diskopunk",
+      "summary": "Diskopunk | Juldagen – Diskopunk",
+      "title": "Diskopunk | Juldagen – Diskopunk",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -394,8 +394,8 @@
       "start": "2026-12-25T19:00:00+01:00",
       "end": "2026-12-25T23:00:00+01:00",
       "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Pop, Punk, Rock, Stora Scen | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet den 25 december!Diskopunk är ett liveband med den absoluta övertygelsen att varje låt är en sm | Tickets: https://tickets.nortic.se/ticket/show/365039 | Source: https://kollektivetlivet.se/event/diskopunk/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Pop, Punk, Rock, Stora Scen | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet den 25 december!Diskopunk är ett liveband med den absoluta övertygelsen att varje låt är en sm | Tickets: https://tickets.nortic.se/ticket/show/365039",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Juldagen, Pop, Punk, Rock, Stora Scen | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet på juldagen 25 december!Den absolut mest självklara hemvändarfesten sker på Kollektivet Livet | Tickets: https://tickets.nortic.se/ticket/show/365039 | Source: https://kollektivetlivet.se/event/diskopunk/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Juldagen, Pop, Punk, Rock, Stora Scen | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet på juldagen 25 december!Den absolut mest självklara hemvändarfesten sker på Kollektivet Livet | Tickets: https://tickets.nortic.se/ticket/show/365039",
       "source_url": "https://kollektivetlivet.se/event/diskopunk/",
       "html_link": "",
       "recurring": false
@@ -421,8 +421,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-19/",
-      "summary": "Bangers i Slottet (Juldagen)",
-      "title": "Bangers i Slottet (Juldagen)",
+      "summary": "Juldagen i Slottet",
+      "title": "Juldagen i Slottet",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -478,8 +478,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-20/",
-      "summary": "Bangers i Slottet (Annandag jul)",
-      "title": "Bangers i Slottet (Annandag jul)",
+      "summary": "Annandag jul i Slottet",
+      "title": "Annandag jul i Slottet",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -573,8 +573,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
-      "summary": "Bangers i Slottet (Nyårsafton)",
-      "title": "Bangers i Slottet (Nyårsafton)",
+      "summary": "Nyårsafton i Slottet",
+      "title": "Nyårsafton i Slottet",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -611,8 +611,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
-      "summary": "Bangers i Slottet (Nyårsdagen)",
-      "title": "Bangers i Slottet (Nyårsdagen)",
+      "summary": "Nyårsdagen i Slottet",
+      "title": "Nyårsdagen i Slottet",
       "marks": {
         "ivan": "none",
         "arina": "none",
