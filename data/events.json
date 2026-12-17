@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:40:01.298365+01:00",
+  "generated_at": "2026-12-17T14:53:16.902257+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -383,8 +383,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/diskopunk/",
-      "summary": "Diskopunk | Juldagen – Diskopunk",
-      "title": "Diskopunk | Juldagen – Diskopunk",
+      "summary": "Diskopunk | Juldagen",
+      "title": "Diskopunk | Juldagen",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -3211,6 +3211,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNzA0MjZUMTYwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://www.encoresundbyberg.se/events/liv-sin-follow-me-10-ar/",
+      "summary": "Liv Sin – Follow Me 10 år",
+      "title": "Liv Sin – Follow Me 10 år",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-04-30T19:00:00+02:00",
+      "end": "2027-04-30T22:00:00+02:00",
+      "location": "Encore, Sundbyberg",
+      "description": "Venue: Encore | Liv Sin firar tio år med debutalbumet \"Follow Me\" – en hel kväll med jubileumsset och VIP-upplevelse. | Dörrar: 19:00 | På scen: 20:00 | Pris: 666 SEK | Source: https://www.encoresundbyberg.se/events/liv-sin-follow-me-10-ar/",
+      "short_description": "Venue: Encore | Liv Sin firar tio år med debutalbumet \"Follow Me\" – en hel kväll med jubileumsset och VIP-upplevelse. | Dörrar: 19:00 | På scen: 20:00 | Pris: 666 SEK",
+      "source_url": "https://www.encoresundbyberg.se/events/liv-sin-follow-me-10-ar/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/boundaries/",
