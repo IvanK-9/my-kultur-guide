@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:53:16.902257+01:00",
+  "generated_at": "2026-12-18T14:29:33.324186+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -152,25 +152,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjEyMTRUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/marshall-from-kl-uran-gbg-clutter/",
-      "summary": "Marshall Live From KL | Uran GBG + Clutter + Östersjöar",
-      "title": "Marshall Live From KL | Uran GBG + Clutter + Östersjöar",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-17T18:30:00+01:00",
-      "end": "2026-12-17T22:30:00+01:00",
-      "location": "Kollektivet Livet (Stora scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Indie Rock, Rock | Marshall Live From Kollektivet Livet | URAN GBG + CLUTTER + ÖSTERSJÖAR TOR 17 DEC. Torsdag den 17 december kommer Marshall Live Fr | Tickets: https://tickets.nortic.se/ticket/show/368043 | Source: https://kollektivetlivet.se/event/marshall-from-kl-uran-gbg-clutter/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indie Rock, Rock | Marshall Live From Kollektivet Livet | URAN GBG + CLUTTER + ÖSTERSJÖAR TOR 17 DEC. Torsdag den 17 december kommer Marshall Live Fr | Tickets: https://tickets.nortic.se/ticket/show/368043",
-      "source_url": "https://kollektivetlivet.se/event/marshall-from-kl-uran-gbg-clutter/",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/the-crown-no-tomorrow-farewell-stockholm/",
@@ -2681,6 +2662,25 @@
       "recurring": true
     },
     {
+      "id": "scraped:https://kollektivetlivet.se/event/bonander-storm-dunder/",
+      "summary": "Bonander + Storm Dunder",
+      "title": "Bonander + Storm Dunder",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-04-02T20:00:00+02:00",
+      "end": "2027-04-02T23:59:00+02:00",
+      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, experimental pop, pop | Price: 200 – 250 kr | Bonander + Storm Dunder | Tickets: https://tickets.nortic.se/ticket/show/372388 | Source: https://kollektivetlivet.se/event/bonander-storm-dunder/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, experimental pop, pop | Price: 200 – 250 kr | Bonander + Storm Dunder | Tickets: https://tickets.nortic.se/ticket/show/372388",
+      "source_url": "https://kollektivetlivet.se/event/bonander-storm-dunder/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "rmtot2qlegf8ql1oeohtdiirks_20270403T160000Z",
       "summary": "Puja & Bhagavad Gita Study (Shiva Temple)",
       "title": "Puja & Bhagavad Gita Study (Shiva Temple)",
@@ -3225,8 +3225,8 @@
       "start": "2027-04-30T19:00:00+02:00",
       "end": "2027-04-30T22:00:00+02:00",
       "location": "Encore, Sundbyberg",
-      "description": "Venue: Encore | Liv Sin firar tio år med debutalbumet \"Follow Me\" – en hel kväll med jubileumsset och VIP-upplevelse. | Dörrar: 19:00 | På scen: 20:00 | Pris: 666 SEK | Source: https://www.encoresundbyberg.se/events/liv-sin-follow-me-10-ar/",
-      "short_description": "Venue: Encore | Liv Sin firar tio år med debutalbumet \"Follow Me\" – en hel kväll med jubileumsset och VIP-upplevelse. | Dörrar: 19:00 | På scen: 20:00 | Pris: 666 SEK",
+      "description": "Venue: Encore | Liv Sin firar tio år med debutalbumet \"Follow Me\" – en hel kväll med jubileumsset och VIP-upplevelse. | Dörrar: 19:00 | På scen: 20:00 | Pris: 666 SEK | Tickets: https://secure.tickster.com/sv/c8tyw5anwzxke90/products | Source: https://www.encoresundbyberg.se/events/liv-sin-follow-me-10-ar/",
+      "short_description": "Venue: Encore | Liv Sin firar tio år med debutalbumet \"Follow Me\" – en hel kväll med jubileumsset och VIP-upplevelse. | Dörrar: 19:00 | På scen: 20:00 | Pris: 666 SEK | Tickets: https://secure.tickster.com/sv/c8tyw5anwzxke90/products",
       "source_url": "https://www.encoresundbyberg.se/events/liv-sin-follow-me-10-ar/",
       "html_link": "",
       "recurring": false
