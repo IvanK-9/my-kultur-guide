@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:29:33.324186+01:00",
+  "generated_at": "2026-12-19T13:51:43.270202+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -152,44 +152,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjEyMTRUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/the-crown-no-tomorrow-farewell-stockholm/",
-      "summary": "The Crown | No Tomorrow - Farewell | Stockholm",
-      "title": "The Crown | No Tomorrow - Farewell | Stockholm",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-18T19:00:00+01:00",
-      "end": "2026-12-19T01:00:00+01:00",
-      "location": "Kollektivet Livet (Stora Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Death-Metal, Thrash, Metal | Price: Early Bird, Stora Scen 295 kr, Ordinarie, Stora Scen 345 kr | The Crown spelar en sista gång i Stockholm på Kollektivet Livet 18 december 2026 under NO TOMORROW – FAREWELL TOUR 2026 Support: Övervåld + Chaos Wie | Tickets: https://secure.tickster.com/u2u0ekp33xzfmfx | Source: https://kollektivetlivet.se/event/the-crown-no-tomorrow-farewell-stockholm/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Death-Metal, Thrash, Metal | Price: Early Bird, Stora Scen 295 kr, Ordinarie, Stora Scen 345 kr | The Crown spelar en sista gång i Stockholm på Kollektivet Livet 18 december 2026 under NO TOMORROW – FAREWELL TOUR 2026 Support: Övervåld + Chaos Wie | Tickets: https://secure.tickster.com/u2u0ekp33xzfmfx",
-      "source_url": "https://kollektivetlivet.se/event/the-crown-no-tomorrow-farewell-stockholm/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-17/",
-      "summary": "Bangers i Slottet",
-      "title": "Bangers i Slottet",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-18T22:00:00+01:00",
-      "end": "2026-12-19T03:00:00+01:00",
-      "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h | Source: https://kollektivetlivet.se/event/klubb-i-slottet-17/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h",
-      "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-17/",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "scraped:https://tickets.nortic.se/ticket/event/84059",
