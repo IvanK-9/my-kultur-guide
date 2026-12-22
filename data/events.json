@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:25:56.785552+01:00",
+  "generated_at": "2026-12-22T15:42:51.023254+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -269,8 +269,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-19/",
-      "summary": "Juldagen i Slottet",
-      "title": "Juldagen i Slottet",
+      "summary": "Juldagen i Hallen",
+      "title": "Juldagen i Hallen",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -280,8 +280,8 @@
       "start": "2026-12-25T22:00:00+01:00",
       "end": "2026-12-26T03:00:00+01:00",
       "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira juldagen med bangers i Slottet i Hallen! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår j� | Source: https://kollektivetlivet.se/event/klubb-i-slottet-19/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira juldagen med bangers i Slottet i Hallen! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår j�",
+      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira juldagen med bangers i Slottet med DJ Sotarn i Hallen! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte n | Source: https://kollektivetlivet.se/event/klubb-i-slottet-19/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira juldagen med bangers i Slottet med DJ Sotarn i Hallen! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte n",
       "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-19/",
       "html_link": "",
       "recurring": false
@@ -326,8 +326,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-20/",
-      "summary": "Annandag jul i Slottet",
-      "title": "Annandag jul i Slottet",
+      "summary": "Annandag jul i Hallen",
+      "title": "Annandag jul i Hallen",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -337,8 +337,8 @@
       "start": "2026-12-26T22:00:00+01:00",
       "end": "2026-12-27T03:00:00+01:00",
       "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h | Source: https://kollektivetlivet.se/event/klubb-i-slottet-20/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | VARJE FREDAG & LÖRDAG!!!! DANS I SLOTTET I HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla acid-h",
+      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira annandag jul med bangers i Slottet, kurerat av våra favoriter Dekis Records! Här spelas det endast bangers. Vi citerar Kakan or | Source: https://kollektivetlivet.se/event/klubb-i-slottet-20/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira annandag jul med bangers i Slottet, kurerat av våra favoriter Dekis Records! Här spelas det endast bangers. Vi citerar Kakan or",
       "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-20/",
       "html_link": "",
       "recurring": false
@@ -421,8 +421,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
-      "summary": "Nyårsafton i Slottet",
-      "title": "Nyårsafton i Slottet",
+      "summary": "Nyårsafton i Hallen",
+      "title": "Nyårsafton i Hallen",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -432,8 +432,8 @@
       "start": "2026-12-31T22:00:00+01:00",
       "end": "2027-01-01T03:00:00+01:00",
       "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci | Source: https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci",
+      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Vi kör indie-special med självaste Henric De La Cour (Dj-set) och Iida (Bad Reputation DJ | Source: https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Vi kör indie-special med självaste Henric De La Cour (Dj-set) och Iida (Bad Reputation DJ",
       "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-nyarsafton/",
       "html_link": "",
       "recurring": false
@@ -459,8 +459,8 @@
     },
     {
       "id": "scraped:https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
-      "summary": "Nyårsdagen i Slottet",
-      "title": "Nyårsdagen i Slottet",
+      "summary": "Nyårsdagen i Hallen",
+      "title": "Nyårsdagen i Hallen",
       "marks": {
         "ivan": "none",
         "arina": "none",
@@ -470,8 +470,8 @@
       "start": "2027-01-01T22:00:00+01:00",
       "end": "2027-01-02T03:00:00+01:00",
       "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci | Source: https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci",
+      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Nyårsdagen i Hallen, eller ska vi snarare säga återställardagen? Eller uppstartsdagen? Oavsett, kom hit, bakis eller inte, och festa med oss fram till | Source: https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Nyårsdagen i Hallen, eller ska vi snarare säga återställardagen? Eller uppstartsdagen? Oavsett, kom hit, bakis eller inte, och festa med oss fram till",
       "source_url": "https://kollektivetlivet.se/event/nyarsdagen-i-slottet/",
       "html_link": "",
       "recurring": false
@@ -527,8 +527,8 @@
       "start": "2027-01-02T22:00:00+01:00",
       "end": "2027-01-03T03:00:00+01:00",
       "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci | Source: https://kollektivetlivet.se/event/bangers-i-slottet/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART ett nyårsfirande I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jävla aci",
+      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART även fest den 2 januari I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jä | Source: https://kollektivetlivet.se/event/bangers-i-slottet/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Det blir SJÄLVKLART även fest den 2 januari I SLOTTET i HALLEN! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte någon svår jä",
       "source_url": "https://kollektivetlivet.se/event/bangers-i-slottet/",
       "html_link": "",
       "recurring": false
@@ -2966,6 +2966,25 @@
       "recurring": false
     },
     {
+      "id": "scraped:https://kollektivetlivet.se/event/planet-emmon-day-emmon-2heartz-die-selection-armours-the-berlangas/",
+      "summary": "Planet EMMON Day | EMMON + 2Heartz + Die Selection + Armours + The Berlangas",
+      "title": "Planet EMMON Day | EMMON + 2Heartz + Die Selection + Armours + The Berlangas",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-04-23T18:00:00+02:00",
+      "end": "2027-04-23T22:00:00+02:00",
+      "location": "Kollektivet Livet (Stora scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, EBM, Electro, Synth | Price: 520 – 570 kr | ”Planet EMMON Day” intar Kollektivet Livet i april 2027Den 23 april 2027 bjuder EMMON in till sin egen kurerade elektroniska festival på | Tickets: https://tickets.nortic.se/ticket/show/369701 | Source: https://kollektivetlivet.se/event/planet-emmon-day-emmon-2heartz-die-selection-armours-the-berlangas/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, EBM, Electro, Synth | Price: 520 – 570 kr | ”Planet EMMON Day” intar Kollektivet Livet i april 2027Den 23 april 2027 bjuder EMMON in till sin egen kurerade elektroniska festival på | Tickets: https://tickets.nortic.se/ticket/show/369701",
+      "source_url": "https://kollektivetlivet.se/event/planet-emmon-day-emmon-2heartz-die-selection-armours-the-berlangas/",
+      "html_link": "",
+      "recurring": false
+    },
+    {
       "id": "rmtot2qlegf8ql1oeohtdiirks_20270424T160000Z",
       "summary": "Puja & Bhagavad Gita Study (Shiva Temple)",
       "title": "Puja & Bhagavad Gita Study (Shiva Temple)",
@@ -3401,6 +3420,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=cm10b3QycWxlZ2Y4cWwxb2VvaHRkaWlya3NfMjAyNzA1MTVUMTYwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/ingenting/",
+      "summary": "[ingenting]",
+      "title": "[ingenting]",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-05-15T19:00:00+02:00",
+      "end": "2027-05-15T23:00:00+02:00",
+      "location": "Kollektivet Livet (Stora scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Indie Rock | Price: 295 – 345 kr | [ingenting] kommer till Kollektivet Livet den 15 maj!!!”Under fullmånen i Tjecko-ko-slovakien såg jag en man gå hem, hand i hand me | Tickets: https://tickets.nortic.se/ticket/show/372825 | Source: https://kollektivetlivet.se/event/ingenting/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Indie, Indie Rock | Price: 295 – 345 kr | [ingenting] kommer till Kollektivet Livet den 15 maj!!!”Under fullmånen i Tjecko-ko-slovakien såg jag en man gå hem, hand i hand me | Tickets: https://tickets.nortic.se/ticket/show/372825",
+      "source_url": "https://kollektivetlivet.se/event/ingenting/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "s7rscdcephq88iodlujreba6t8_20270515T180000Z",
