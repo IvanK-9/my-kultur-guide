@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:42:51.023254+01:00",
+  "generated_at": "2026-12-23T15:29:49.420945+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -2261,6 +2261,25 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=czdyc2NkY2VwaHE4OGlvZGx1anJlYmE2dDhfMjAyNzAzMTNUMTkwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
+    },
+    {
+      "id": "scraped:https://kollektivetlivet.se/event/the-egyptian-lover/",
+      "summary": "The Egyptian Lover",
+      "title": "The Egyptian Lover",
+      "marks": {
+        "ivan": "none",
+        "arina": "none",
+        "jan": "none"
+      },
+      "color_id": "",
+      "start": "2027-03-13T22:00:00+01:00",
+      "end": "2027-03-14T03:00:00+01:00",
+      "location": "Kollektivet Livet (Stora Scen), Stockholm",
+      "description": "Venue: Kollektivet Livet | Genre: Konsert, Elektroniskt, Electro, Acid-House | STUDIO SVEN PRESENTERAR – THE EGYPTIAN LOVER *BILJETTER UTE NU* En levande legend, en sann pionjär och en av de mest inflytelserika profilerna inom | Tickets: https://tickets.nortic.se/ticket/show/372979?fbclid=IwY2xjawWYetBleHRuA2FlbQIxMABwZG9mAWJyaWQRMXVkekRvRzJFTnFDRVNUeUtzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfxb7K0FtJolfj8AYNYZVxIxaq2SMWMvvd3JFmJywwKk5SOwUvo2UjFoPLbAU_aem_QYfQGpB-BSSiLt_NVopO8g | Source: https://kollektivetlivet.se/event/the-egyptian-lover/",
+      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Elektroniskt, Electro, Acid-House | STUDIO SVEN PRESENTERAR – THE EGYPTIAN LOVER *BILJETTER UTE NU* En levande legend, en sann pionjär och en av de mest inflytelserika profilerna inom | Tickets: https://tickets.nortic.se/ticket/show/372979?fbclid=IwY2xjawWYetBleHRuA2FlbQIxMABwZG9mAWJyaWQRMXVkekRvRzJFTnFDRVNUeUtzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfxb7K0FtJolfj8AYNYZVxIxaq2SMWMvvd3JFmJywwKk5SOwUvo2UjFoPLbAU_aem_QYfQGpB-BSSiLt_NVopO8g",
+      "source_url": "https://kollektivetlivet.se/event/the-egyptian-lover/",
+      "html_link": "",
+      "recurring": false
     },
     {
       "id": "9hq0smthfebth2v42ojl7optlo_20270314T130000Z",
