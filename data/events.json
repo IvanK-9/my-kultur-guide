@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:23:45.317482+01:00",
+  "generated_at": "2026-12-26T14:52:31.535219+01:00",
   "events": [
     {
       "id": "g4r88t4m6un5jg3o37svg27hak_20261130T170000Z",
@@ -228,63 +228,6 @@
       "source_url": null,
       "html_link": "https://www.google.com/calendar/event?eid=ZzRyODh0NG02dW41amczbzM3c3ZnMjdoYWtfMjAyNjEyMjFUMTcwMDAwWiBjMjJkNTBmNjMwMThhZTAxZWI5OTVkYzQ4YWVkYmRjYWZlMWQxNzkzYWQwNDk4MmI4OTVkM2IzMDU0MDMzNGZkQGc",
       "recurring": true
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/diskopunk/",
-      "summary": "Diskopunk | Juldagen",
-      "title": "Diskopunk | Juldagen",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-25T19:00:00+01:00",
-      "end": "2026-12-25T23:00:00+01:00",
-      "location": "Kollektivet Livet (Lilla Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Konsert, Juldagen, Pop, Punk, Rock, Stora Scen | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet på juldagen 25 december!Den absolut mest självklara hemvändarfesten sker på Kollektivet Livet | Tickets: https://tickets.nortic.se/ticket/show/365039 | Source: https://kollektivetlivet.se/event/diskopunk/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Konsert, Juldagen, Pop, Punk, Rock, Stora Scen | Price: 295 – 345 kr | Diskopunk kommer till Kollektivet Livet på juldagen 25 december!Den absolut mest självklara hemvändarfesten sker på Kollektivet Livet | Tickets: https://tickets.nortic.se/ticket/show/365039",
-      "source_url": "https://kollektivetlivet.se/event/diskopunk/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/juldagspopen-2026-klubb-panda-2-0-och-popklubb/",
-      "summary": "Juldagspopen 2026 - Klubb Panda 2.0 och Popklubb",
-      "title": "Juldagspopen 2026 - Klubb Panda 2.0 och Popklubb",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-25T20:00:00+01:00",
-      "end": "2026-12-25T23:00:00+01:00",
-      "location": "Kollektivet Livet (Stora Scen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie | ☆ En jultradition viktigare än både Kalle och sill – årets indiefest är tillbaka för nionde gången! Popklubb och Panda 2.0 förvandlar Kollek | Source: https://kollektivetlivet.se/event/juldagspopen-2026-klubb-panda-2-0-och-popklubb/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie | ☆ En jultradition viktigare än både Kalle och sill – årets indiefest är tillbaka för nionde gången! Popklubb och Panda 2.0 förvandlar Kollek",
-      "source_url": "https://kollektivetlivet.se/event/juldagspopen-2026-klubb-panda-2-0-och-popklubb/",
-      "html_link": "",
-      "recurring": false
-    },
-    {
-      "id": "scraped:https://kollektivetlivet.se/event/klubb-i-slottet-19/",
-      "summary": "Juldagen i Hallen",
-      "title": "Juldagen i Hallen",
-      "marks": {
-        "ivan": "none",
-        "arina": "none",
-        "jan": "none"
-      },
-      "color_id": "",
-      "start": "2026-12-25T22:00:00+01:00",
-      "end": "2026-12-26T03:00:00+01:00",
-      "location": "Kollektivet Livet (Hallen), Stockholm",
-      "description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira juldagen med bangers i Slottet med DJ Sotarn i Hallen! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte n | Source: https://kollektivetlivet.se/event/klubb-i-slottet-19/",
-      "short_description": "Venue: Kollektivet Livet | Genre: Klubb, Pop, Indie, Rock, Eurodance, EDM | Price: Fri entré | Varmt välkommen att fira juldagen med bangers i Slottet med DJ Sotarn i Hallen! 🏰 Här spelas det endast bangers. Vi citerar Kakan ordagrannt ”Inte n",
-      "source_url": "https://kollektivetlivet.se/event/klubb-i-slottet-19/",
-      "html_link": "",
-      "recurring": false
     },
     {
       "id": "rmtot2qlegf8ql1oeohtdiirks_20261226T170000Z",
